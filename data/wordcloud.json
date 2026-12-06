@@ -3,7 +3,7 @@
     {
       "id": "computational-models",
       "label": "Computational Models",
-      "count": 26,
+      "count": 27,
       "family": "modelling",
       "related": []
     },
@@ -46,14 +46,14 @@
     {
       "id": "cerebellum",
       "label": "Cerebellum",
-      "count": 19,
+      "count": 20,
       "family": "concepts",
       "related": []
     },
     {
       "id": "schizophrenia",
       "label": "Schizophrenia",
-      "count": 16,
+      "count": 17,
       "family": "pathology",
       "related": []
     },
@@ -164,6 +164,13 @@
       "related": []
     },
     {
+      "id": "neurodevelopment",
+      "label": "Neurodevelopment",
+      "count": 6,
+      "family": "pathology",
+      "related": []
+    },
+    {
       "id": "predictive-modelling",
       "label": "Predictive Modelling",
       "count": 6,
@@ -189,13 +196,6 @@
       "label": "Digital Twins",
       "count": 5,
       "family": "modelling",
-      "related": []
-    },
-    {
-      "id": "neurodevelopment",
-      "label": "Neurodevelopment",
-      "count": 5,
-      "family": "pathology",
       "related": []
     },
     {

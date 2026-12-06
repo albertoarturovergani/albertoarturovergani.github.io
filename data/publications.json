@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "id": "Faris2027SIRSCerebellarMicrocircuit",
+      "type": "conference",
+      "status": "Abstract in preparation for submission",
+      "year": 2027,
+      "title": "Altered Cerebellar Microcircuit Function in Juvenile 22q11.2 Deletion Mice: Implications for Schizophrenia Susceptibility",
+      "authors": "Pawan Faris, Alberto Arturo Vergani, Maria Conforti, Giorgia Pellavio, Eleonora Pali, Francesco Pio Ercolino, Filippo Marchetti, Claudia Casellato, Francesca Prestori, Egidio D'Angelo",
+      "venue": "Schizophrenia International Research Society (SIRS) 2027 Annual Congress",
+      "doi": "",
+      "url": "https://sirs.societyconference.com/v2/",
+      "note": "Conference abstract in preparation for submission. Congress dates: April 10–14, 2027",
+      "abstract": "",
+      "bibtex": "@inproceedings{Faris2027SIRSCerebellarMicrocircuit,\n  abstract = {},\n  author = {Faris, Pawan and \\textbf{Vergani, Alberto Arturo} and Conforti, Maria and Pellavio, Giorgia and Pali, Eleonora and Ercolino, Francesco Pio and Marchetti, Filippo and Casellato, Claudia and Prestori, Francesca and D'Angelo, Egidio},\n  title = {Altered Cerebellar Microcircuit Function in Juvenile {22q11.2} Deletion Mice: Implications for Schizophrenia Susceptibility},\n  booktitle = {Schizophrenia International Research Society ({SIRS}) 2027 Annual Congress},\n  year = {2027},\n  month = apr,\n  address = {Montréal, Canada},\n  note = {Conference abstract in preparation for submission. Congress dates: April 10--14, 2027},\n  url = {https://sirs.societyconference.com/v2/}\n}",
+      "topics": [
+        "neuroscience",
+        "computer-science",
+        "brain-modelling",
+        "cerebellum",
+        "schizophrenia",
+        "neurodevelopment"
+      ],
+      "abstract_source": "",
+      "abstract_license": "",
+      "abstract_license_url": "",
+      "repositories": [],
+      "videos": [],
+      "keywords": [
+        "computational-models",
+        "cerebellum",
+        "schizophrenia",
+        "neurodevelopment"
+      ]
+    },
+    {
       "id": "Lionti2027AuditoryArtifact",
       "type": "conference",
       "status": "Planned / verify acceptance",
@@ -23,14 +56,14 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "eeg",
         "visual-attention",
         "neuroengineering",
         "brain-stimulation",
         "tms-eeg"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "DeGrazia2027InSilicoCerebellarTMS",
@@ -57,13 +90,13 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "computational-models",
         "cerebellum",
         "neuroengineering",
         "brain-stimulation"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "Peroni2027SCN1A",
@@ -88,13 +121,13 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "neuroengineering",
         "brain-stimulation",
         "neurodevelopment",
         "epilepsy"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "fabbrizzi2026digitaltwin",
@@ -120,13 +153,13 @@
       "abstract_license": "CC BY 4.0",
       "abstract_license_url": "https://creativecommons.org/licenses/by/4.0/",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "computational-models",
         "neural-dynamics",
         "neuroengineering",
         "digital-twins"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "Vergani_2026_Matteucci",
@@ -149,10 +182,10 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "history-of-neuroscience"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2026lombroso",
@@ -175,10 +208,10 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "history-of-neuroscience"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "amato2026gender",
@@ -203,14 +236,14 @@
       "abstract_license": "CC BY",
       "abstract_license_url": "https://iris.santannapisa.it/retrieve/62e71955-5657-4028-928f-ae00a3cc1fbd/A%20D%20Transl%20Res%20%20%20Clin%20Interv%20-%202026%20-%20Amato%20-%20EEG%20recordings%20during%20visuo%E2%80%90attentive%20task%20reduce%20sex%20bias%20in%20Alzheimer%20s.pdf",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "cognitive-decline",
         "eeg",
         "visual-attention",
         "neuroengineering",
         "alzheimer-disease"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2026effective",
@@ -241,13 +274,13 @@
           "label": "GitHub"
         }
       ],
+      "videos": [],
       "keywords": [
         "eeg",
         "neuroengineering",
         "brain-stimulation",
         "tms-eeg"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "Vrizzietal2026",
@@ -271,10 +304,10 @@
       "abstract_license": "CC BY 4.0",
       "abstract_license_url": "https://creativecommons.org/licenses/by/4.0/",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "machine-learning"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "rizzaLocatelli",
@@ -296,10 +329,10 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "history-of-neuroscience"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "mazzeo2026towards",
@@ -322,11 +355,11 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "cognitive-decline",
         "alzheimer-disease"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "Faris2026_cellalterations_prep",
@@ -350,12 +383,12 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "cerebellum",
         "schizophrenia",
         "predictive-modelling"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani_2026_SZ1",
@@ -386,6 +419,7 @@
           "label": "GitHub"
         }
       ],
+      "videos": [],
       "keywords": [
         "computational-models",
         "cerebellum",
@@ -393,8 +427,7 @@
         "atrophy",
         "spiking-networks",
         "neural-networks"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "amato2026normative",
@@ -421,14 +454,14 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "eeg",
         "neuroengineering",
         "neurodevelopment",
         "functional-connectivity",
         "autism"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "Lomi2026GRIN",
@@ -454,6 +487,7 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "eeg",
         "neural-dynamics",
@@ -463,8 +497,7 @@
         "epilepsy",
         "tms-eeg",
         "functional-connectivity"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "conforti2026prinNEATMOVE",
@@ -491,14 +524,14 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "computational-models",
         "cerebellum",
         "neuroengineering",
         "brain-stimulation",
         "dosimetry"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "Vergani2026DeepNuclei",
@@ -525,13 +558,13 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "computational-models",
         "cerebellum",
         "schizophrenia",
         "dopamine"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "Mazzeo2025",
@@ -555,11 +588,11 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "cognitive-decline",
         "neuroengineering"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2025hill",
@@ -581,10 +614,10 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "history-of-neuroscience"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "amato2025digital",
@@ -614,13 +647,13 @@
           "label": "GitHub DADD"
         }
       ],
+      "videos": [],
       "keywords": [
         "computational-models",
         "cognitive-decline",
         "alzheimer-disease",
         "digital-twins"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2025erp",
@@ -651,6 +684,7 @@
           "label": "GitHub"
         }
       ],
+      "videos": [],
       "keywords": [
         "cognitive-decline",
         "eeg",
@@ -658,8 +692,7 @@
         "neuroimaging",
         "erp",
         "neuroengineering"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "taddeini2025extended",
@@ -683,11 +716,11 @@
       "abstract_license": "CC BY 4.0",
       "abstract_license_url": "https://creativecommons.org/licenses/by/4.0/",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "eeg",
         "neural-dynamics"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2025galvani",
@@ -710,10 +743,10 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "history-of-neuroscience"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "amato2025personalized",
@@ -743,14 +776,14 @@
           "label": "GitHub model"
         }
       ],
+      "videos": [],
       "keywords": [
         "computational-models",
         "cognitive-decline",
         "alzheimer-disease",
         "atrophy",
         "digital-twins"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2025stein",
@@ -774,11 +807,11 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "neuroengineering",
         "history-of-neuroscience"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "degrazia2025cns",
@@ -803,11 +836,11 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "computational-models",
         "cerebellum"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "farisMnesis2025dopamineA",
@@ -831,11 +864,11 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "cerebellum",
         "schizophrenia"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "VerganiEbrains2025SchizoCerebellum",
@@ -861,13 +894,13 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "computational-models",
         "cerebellum",
         "schizophrenia",
         "brain-resilience"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "faris2025cerebellar",
@@ -892,13 +925,13 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "cerebellum",
         "schizophrenia",
         "neural-dynamics",
         "dopamine"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "Faris2025CerebellarDopamine",
@@ -923,13 +956,13 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "cerebellum",
         "schizophrenia",
         "neural-dynamics",
         "dopamine"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2025dcp25",
@@ -955,13 +988,6 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
-      "keywords": [
-        "computational-models",
-        "cerebellum",
-        "schizophrenia",
-        "neural-dynamics",
-        "brain-resilience"
-      ],
       "videos": [
         {
           "youtube_id": "TPR1C_AN_0I",
@@ -971,6 +997,13 @@
           "context": "Dynamics and Complexity Workshop (DCP25), Pisa, 2025",
           "note": "Video recording of the talk corresponding to this DCP25 conference contribution. Link supplied by the CISSC event organizers in November 2026."
         }
+      ],
+      "keywords": [
+        "computational-models",
+        "cerebellum",
+        "schizophrenia",
+        "neural-dynamics",
+        "brain-resilience"
       ]
     },
     {
@@ -997,13 +1030,13 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "computational-models",
         "cerebellum",
         "schizophrenia",
         "brain-resilience"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "amato2025cns",
@@ -1029,6 +1062,7 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "computational-models",
         "cognitive-decline",
@@ -1036,8 +1070,7 @@
         "alzheimer-disease",
         "atrophy",
         "digital-twins"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "Faris2025_SIF",
@@ -1063,14 +1096,14 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "eeg",
         "cerebellum",
         "schizophrenia",
         "neural-dynamics",
         "dopamine"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2025mnesys",
@@ -1096,13 +1129,13 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "computational-models",
         "cerebellum",
         "schizophrenia",
         "atrophy"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "farisMnesis2025dopamineB",
@@ -1127,12 +1160,12 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "cerebellum",
         "schizophrenia",
         "dopamine"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2025cobrain",
@@ -1158,13 +1191,13 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "computational-models",
         "cerebellum",
         "schizophrenia",
         "brain-resilience"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2025cns",
@@ -1190,13 +1223,13 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "computational-models",
         "cerebellum",
         "schizophrenia",
         "brain-resilience"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2025saccadic",
@@ -1222,12 +1255,12 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "computational-models",
         "cerebellum",
         "schizophrenia"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "peroni2025eccn",
@@ -1252,13 +1285,13 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "neuroengineering",
         "brain-stimulation",
         "neurodevelopment",
         "epilepsy"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "Peroni2025TMS_SCN1A",
@@ -1283,13 +1316,13 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "neuroengineering",
         "brain-stimulation",
         "neurodevelopment",
         "epilepsy"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "taddeini2024dopaminergic",
@@ -1313,11 +1346,11 @@
       "abstract_license": "CC BY-NC-ND 4.0",
       "abstract_license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "dopamine",
         "parkinson-disease"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2024hans",
@@ -1341,11 +1374,11 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "eeg",
         "history-of-neuroscience"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2024louis",
@@ -1369,11 +1402,11 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "computational-models",
         "history-of-neuroscience"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "amato2024personalized",
@@ -1399,14 +1432,14 @@
       "abstract_license": "CC BY-NC 4.0",
       "abstract_license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "computational-models",
         "cognitive-decline",
         "eeg",
         "alzheimer-disease",
         "atrophy"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "Vergani2024FENS",
@@ -1431,14 +1464,14 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "cognitive-decline",
         "eeg",
         "visual-attention",
         "erp",
         "neuroengineering"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "amato2024predicting",
@@ -1464,14 +1497,14 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "cognitive-decline",
         "eeg",
         "neuroengineering",
         "alzheimer-disease",
         "predictive-modelling"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2024eventSINDEM",
@@ -1495,11 +1528,11 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "cognitive-decline",
         "neuroengineering"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2024eventSIPF",
@@ -1524,14 +1557,14 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "cognitive-decline",
         "eeg",
         "visual-attention",
         "erp",
         "neuroengineering"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2024erice",
@@ -1557,13 +1590,13 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "computational-models",
         "cerebellum",
         "schizophrenia",
         "atrophy"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "mazzeo2023machine",
@@ -1588,13 +1621,13 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "cognitive-decline",
         "machine-learning",
         "alzheimer-disease",
         "predictive-modelling"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "lassi2023degradation",
@@ -1625,13 +1658,13 @@
           "label": "GitHub"
         }
       ],
+      "videos": [],
       "keywords": [
         "cognitive-decline",
         "eeg",
         "neuroimaging",
         "alzheimer-disease"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "ortone2023dopamine",
@@ -1658,6 +1691,7 @@
       "abstract_license": "CC BY 4.0",
       "abstract_license_url": "https://creativecommons.org/licenses/by/4.0/",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "computational-models",
         "neuroengineering",
@@ -1665,8 +1699,7 @@
         "spiking-networks",
         "neural-networks",
         "parkinson-disease"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "Mazzeo2023",
@@ -1692,14 +1725,14 @@
       "abstract_license": "CC BY 4.0",
       "abstract_license_url": "https://creativecommons.org/licenses/by/4.0/",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "cognitive-decline",
         "machine-learning",
         "neuroengineering",
         "alzheimer-disease",
         "predictive-modelling"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2023electrophysiology",
@@ -1723,13 +1756,13 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "cognitive-decline",
         "eeg",
         "visual-attention",
         "neural-dynamics"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2023erpsSIPF",
@@ -1753,13 +1786,13 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "cognitive-decline",
         "eeg",
         "visual-attention",
         "erp"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2023erpsSINDEM",
@@ -1783,13 +1816,13 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "cognitive-decline",
         "eeg",
         "visual-attention",
         "erp"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2023p300",
@@ -1813,12 +1846,12 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "cognitive-decline",
         "eeg",
         "erp"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2023study",
@@ -1842,13 +1875,13 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "cognitive-decline",
         "eeg",
         "visual-attention",
         "erp"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2022solving",
@@ -1871,12 +1904,12 @@
       "abstract_license": "CC BY 4.0",
       "abstract_license_url": "https://creativecommons.org/licenses/by/4.0/",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "machine-learning",
         "clustering",
         "soft-clustering"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2022electrophysiological",
@@ -1900,12 +1933,12 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "cognitive-decline",
         "eeg",
         "visual-attention"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2022event",
@@ -1929,14 +1962,14 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "cognitive-decline",
         "eeg",
         "visual-attention",
         "neural-dynamics",
         "erp"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "amato2022eeg",
@@ -1963,6 +1996,7 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "computational-models",
         "cognitive-decline",
@@ -1970,8 +2004,7 @@
         "neuroengineering",
         "alzheimer-disease",
         "digital-twins"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2022temporal",
@@ -1996,13 +2029,13 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "cognitive-decline",
         "eeg",
         "erp",
         "neuroengineering"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2021modulation",
@@ -2026,12 +2059,12 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "computational-models",
         "visual-attention",
         "predictive-modelling"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2021simulating",
@@ -2056,14 +2089,14 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "computational-models",
         "visual-attention",
         "history-of-neuroscience",
         "predictive-modelling",
         "spiking-networks"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "huyck2020hot",
@@ -2088,12 +2121,12 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "computational-models",
         "spiking-networks",
         "neural-networks"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2020resting",
@@ -2121,14 +2154,14 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "visual-attention",
         "machine-learning",
         "neuroimaging",
         "fmri",
         "mri"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2020critical",
@@ -2153,12 +2186,12 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "computational-models",
         "spiking-networks",
         "neural-networks"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "huyck2020hotPoster",
@@ -2183,11 +2216,11 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "computational-models",
         "spiking-networks"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "temporal_classes_RS-fMRI",
@@ -2211,12 +2244,12 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "neuroimaging",
         "fmri",
         "mri"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "gonella2019cloud",
@@ -2242,12 +2275,12 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "machine-learning",
         "clustering",
         "soft-clustering"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "martinelli2019comparison",
@@ -2275,6 +2308,7 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "machine-learning",
         "neuroimaging",
@@ -2282,8 +2316,7 @@
         "fmri",
         "soft-clustering",
         "mri"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "binaghi2018computation",
@@ -2311,13 +2344,6 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
-      "keywords": [
-        "visual-attention",
-        "machine-learning",
-        "neuroimaging",
-        "fmri",
-        "mri"
-      ],
       "videos": [
         {
           "youtube_id": "OQ-7-CJT8fI",
@@ -2327,6 +2353,13 @@
           "context": "Human Brain Project School, Obergurgl, 2016",
           "note": "Related methodological presentation recorded in 2016. It discusses activation-weighted vectors, but is not the recorded presentation of the 2018 journal article."
         }
+      ],
+      "keywords": [
+        "visual-attention",
+        "machine-learning",
+        "neuroimaging",
+        "fmri",
+        "mri"
       ]
     },
     {
@@ -2358,12 +2391,12 @@
           "label": "GitHub implementation"
         }
       ],
+      "videos": [],
       "keywords": [
         "machine-learning",
         "clustering",
         "soft-clustering"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2018clustering",
@@ -2391,6 +2424,7 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "machine-learning",
         "neuroimaging",
@@ -2398,8 +2432,7 @@
         "fmri",
         "soft-clustering",
         "mri"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2018resting",
@@ -2427,6 +2460,7 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "visual-attention",
         "machine-learning",
@@ -2437,8 +2471,7 @@
         "soft-clustering",
         "functional-connectivity",
         "mri"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2018contributions",
@@ -2467,10 +2500,6 @@
           "label": "Atlas on GitHub"
         }
       ],
-      "keywords": [
-        "neuroimaging",
-        "fmri"
-      ],
       "videos": [
         {
           "youtube_id": "ZMNyjm0DYOo",
@@ -2480,6 +2509,10 @@
           "context": "Human Brain Project Education Workshop, Manchester, 2016",
           "note": "Related HBP workshop talk from 2016 on computational intelligence and fMRI, a research direction developed in the subsequent PhD thesis."
         }
+      ],
+      "keywords": [
+        "neuroimaging",
+        "fmri"
       ]
     },
     {
@@ -2506,12 +2539,12 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "machine-learning",
         "clustering",
         "soft-clustering"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2017cluster",
@@ -2539,14 +2572,14 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "machine-learning",
         "neuroimaging",
         "clustering",
         "fmri",
         "soft-clustering"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2017quantitative",
@@ -2579,11 +2612,11 @@
           "label": "Atlas on GitHub"
         }
       ],
+      "videos": [],
       "keywords": [
         "machine-learning",
         "neuroimaging"
-      ],
-      "videos": []
+      ]
     },
     {
       "id": "vergani2016fsl",
@@ -2616,10 +2649,6 @@
           "label": "Atlas on GitHub"
         }
       ],
-      "keywords": [
-        "machine-learning",
-        "neuroimaging"
-      ],
       "videos": [
         {
           "youtube_id": "OQ-7-CJT8fI",
@@ -2629,6 +2658,10 @@
           "context": "Human Brain Project School, Obergurgl, 2016",
           "note": "A related HBP School presentation about activation-weighted vectors, not a recording of the INCF Neuroinformatics Conference abstract."
         }
+      ],
+      "keywords": [
+        "machine-learning",
+        "neuroimaging"
       ]
     },
     {
@@ -2652,8 +2685,8 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
-      "keywords": [],
-      "videos": []
+      "videos": [],
+      "keywords": []
     },
     {
       "id": "vergani2012bscthesis",
@@ -2676,10 +2709,10 @@
       "abstract_license": "",
       "abstract_license_url": "",
       "repositories": [],
+      "videos": [],
       "keywords": [
         "cognitive-decline"
-      ],
-      "videos": []
+      ]
     }
   ]
 }
