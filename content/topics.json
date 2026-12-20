@@ -53,7 +53,8 @@
     "machine-learning"
   ],
   "rizzaLocatelli": [
-    "history"
+    "history",
+    "neuroscience"
   ],
   "mazzeo2026towards": [
     "neuroscience",
@@ -69,7 +70,8 @@
     "computer-science",
     "brain-modelling",
     "cerebellum",
-    "schizophrenia"
+    "schizophrenia",
+    "brain-and-cognitive-resilience"
   ],
   "amato2026normative": [
     "neuroscience",
@@ -108,7 +110,8 @@
     "neuroengineering"
   ],
   "vergani2025hill": [
-    "history"
+    "history",
+    "neuroscience"
   ],
   "amato2025digital": [
     "neuroscience",
@@ -528,5 +531,16 @@
     "cerebellum",
     "schizophrenia",
     "neurodevelopment"
+  ],
+  "Vergani2026PredictiveCancellation": [
+    "neuroscience",
+    "cognitive-science",
+    "neuroengineering",
+    "computer-science",
+    "brain-and-cognitive-resilience"
+  ],
+  "Vergani2026ShapeOfThought": [
+    "history",
+    "cognitive-science"
   ]
 }

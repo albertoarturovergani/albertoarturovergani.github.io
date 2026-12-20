@@ -28,7 +28,7 @@ ABSTRACT_SOURCES_FILE = ROOT / 'content' / 'abstract_sources.json'
 REPOSITORIES_FILE = ROOT / 'content' / 'repositories.json'
 PUBLICATION_VIDEOS_FILE = ROOT / 'content' / 'publication_videos.json'
 
-TOPICS = {'neuroscience', 'computer-science', 'computational-intelligence', 'soft-computing', 'medical-informatics', 'history', 'neuroengineering', 'education', 'brain-modelling', 'machine-learning', 'eeg', 'neuroimaging', 'cerebellum', 'cognitive-decline', 'schizophrenia', 'brain-stimulation', 'spiking-networks', 'dopamine', 'neurodevelopment', 'parkinson', 'autism', 'other'}
+TOPICS = {'neuroscience', 'cognitive-science', 'brain-and-cognitive-resilience', 'computer-science', 'computational-intelligence', 'soft-computing', 'medical-informatics', 'history', 'neuroengineering', 'education', 'brain-modelling', 'machine-learning', 'eeg', 'neuroimaging', 'cerebellum', 'cognitive-decline', 'schizophrenia', 'brain-stimulation', 'spiking-networks', 'dopamine', 'neurodevelopment', 'parkinson', 'autism', 'other'}
 
 BINAGHI_TOPICS = ('computer-science', 'computational-intelligence', 'soft-computing', 'machine-learning', 'medical-informatics')
 
@@ -450,6 +450,13 @@ def main() -> int:
     not_found = set(topic_overrides) - set(unique)
     if not_found:
         print('WARNING: topic metadata has unused keys: ' + ', '.join(sorted(not_found)), file=sys.stderr)
+    # Keep the CV's citation numbers when Pages rebuilds the bibliography.
+    cv = (ROOT / 'cv.html').read_text(encoding='utf-8')
+    by_id = {p['id']: p for p in normalized}
+    for key, number in re.findall(r'href="publications\.html\?refs=([^"]+)"[^>]*>\[(\d+)\]</a>', cv):
+        if key not in by_id:
+            raise ValueError(f'CV citation missing from BibTeX: {key}')
+        by_id[key]['cvNumber'] = int(number)
     build_wordcloud(normalized)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({'items': normalized}, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')

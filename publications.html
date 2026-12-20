@@ -13,7 +13,7 @@
 <link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="assets/style.css?v=readability-20261121" rel="stylesheet"/>
 <link href="assets/publication-videos.css?v=20261121" rel="stylesheet"/>
-<script defer="" src="assets/main.js?v=cv-topics-20261220"></script>
+<script defer="" src="assets/main.js?v=all-contributions-20261220"></script>
 </head>
 <body data-page="publications">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -32,12 +32,12 @@
 <div class="container">
 <div class="bib-toolbar"><div class="bib-toolbar-heading"><div><p class="eyebrow">BROWSE THE RECORDS</p><h2>Publication archive</h2></div><a class="bib-download" download="" href="vergani_scholar.bib">Download BibTeX <span aria-hidden="true">↓</span></a></div>
 <div class="bib-filter-row"><div aria-label="Filter publications by scientific topic" class="topic-filter-block">
-<div class="topic-filter-intro"><p class="topic-filter-label">1. EXPLORE BY SUBJECT</p><p>Select several tags; a work can belong to multiple subjects.</p></div>
+<div class="topic-filter-intro"><p class="topic-filter-label">1. EXPLORE BY SUBJECT</p><p>Select a tag to focus on one subject, then add others to combine them.</p></div>
 <div aria-label="Publication topic presets and disciplines" class="filter-pills topic-pills" id="publication-topics" role="group">
 <button aria-pressed="true" class="filter-pill active" data-topic="neuroscience" type="button">Neuroscience <span data-topic-count="neuroscience">—</span></button>
 <button aria-pressed="true" class="filter-pill active" data-topic="cognitive-science" type="button">Cognitive science <span data-topic-count="cognitive-science">—</span></button>
 <button aria-pressed="true" class="filter-pill active" data-topic="computer-science" type="button">Computer science &amp; AI <span data-topic-count="computer-science">—</span></button>
-<button aria-pressed="false" class="filter-pill" data-topic="history" type="button">History of science <span data-topic-count="history">—</span></button>
+<button aria-pressed="true" class="filter-pill active" data-topic="history" type="button">History of science <span data-topic-count="history">—</span></button>
 <button aria-pressed="true" class="filter-pill active" data-topic="brain-modelling" type="button">Brain modelling &amp; digital twins <span data-topic-count="brain-modelling">—</span></button>
 <button aria-pressed="true" class="filter-pill active" data-topic="brain-and-cognitive-resilience" type="button">Brain and cognitive resilience <span data-topic-count="brain-and-cognitive-resilience">—</span></button>
 <button aria-pressed="true" class="filter-pill active" data-topic="neuroengineering" type="button">Neuroengineering <span data-topic-count="neuroengineering">—</span></button>
@@ -61,7 +61,7 @@
 <button aria-pressed="true" class="filter-pill active" data-topic="autism" type="button">Autism <span data-topic-count="autism">—</span></button>
 <button aria-pressed="true" class="filter-pill active" data-topic="other" type="button">Other / interdisciplinary <span data-topic-count="other">—</span></button>
 </div></details>
-<div class="tag-match-tools"><label for="topic-match-mode">When multiple tags are selected:</label><select id="topic-match-mode" aria-label="How to combine selected topics"><option value="any">Match ANY selected tag (OR)</option><option value="all">Match ALL selected tags (AND)</option></select><button id="topic-clear-selection" class="topic-clear-selection" type="button">Clear selected topics</button></div>
+<div class="tag-match-tools"><label for="topic-match-mode">When multiple tags are selected:</label><select id="topic-match-mode" aria-label="How to combine selected topics"><option value="any">Match ANY selected tag (OR)</option><option value="all">Match ALL selected tags (AND)</option></select><button id="publication-reset" class="topic-clear-selection" type="button">Show all contributions</button><button id="topic-clear-selection" class="topic-clear-selection" type="button">Clear selected topics</button></div>
 </div><div class="publication-title-search"><p class="topic-filter-label">2. SEARCH PUBLICATION TITLES</p>
 <div class="search-tools"><label class="search-control"><span class="sr-only">Search words or fragments in publication titles</span><svg aria-hidden="true" fill="none" height="17" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" width="17"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg><input autocomplete="off" list="publication-title-suggestions" id="publication-search" placeholder="Type part of a title (e.g. cerebell, epilep, EEG)…" type="search"/><datalist id="publication-title-suggestions"></datalist></label>
 <label class="year-control"><span class="sr-only">Filter by year</span><select id="publication-year"><option value="all">All years</option></select></label></div></div>

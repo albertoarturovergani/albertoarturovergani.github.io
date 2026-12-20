@@ -175,7 +175,7 @@ function renderBibliography(items) {
   let keyword = params.get('keyword') || '';
   const requested = params.get('topics') ?? params.get('topic');
   const validTopics = new Set(items.flatMap(item => item.topics || []));
-  const defaultTopics = new Set(Object.keys(TOPIC_NAMES).filter(code => code !== 'history' && validTopics.has(code)));
+  const defaultTopics = new Set(validTopics);
   const legacyAll = params.get('view') === 'all';
   const selectedTopics = requested === null ?
     new Set(keyword ? [] : (legacyAll ? validTopics : defaultTopics)) :
@@ -209,7 +209,7 @@ function renderBibliography(items) {
   }
 
   const counts = { all: items.length, journal: 0, conference: 0, preprint: 0, thesis: 0 };
-  const topicCounts = { all: items.length, default: items.filter(item => !(item.topics || []).includes('history')).length };
+  const topicCounts = { all: items.length, default: items.length };
   for (const item of items) {
     counts[item.type] = (counts[item.type] || 0) + 1;
     for (const tag of (item.topics || ['other'])) {
@@ -258,8 +258,8 @@ function renderBibliography(items) {
   function setFilter(value) { filter = value; styleButtons(typeButtons, 'filter', filter); update(); }
   function setTopic(value) {
     explicitTopicFilter = true;
-    if (value === 'history' && !selectedTopics.has('history') && isDefaultTopicSelection()) {
-      selectedTopics.clear(); selectedTopics.add('history');
+    if (isDefaultTopicSelection()) {
+      selectedTopics.clear(); selectedTopics.add(value);
     } else if (selectedTopics.has(value)) selectedTopics.delete(value);
     else selectedTopics.add(value);
     styleTopics(); updateUrl(); update();
@@ -268,6 +268,7 @@ function renderBibliography(items) {
     explicitTopicFilter = true;
     selectedTopics.clear(); styleTopics(); updateUrl(); update();
   }
+  document.getElementById('publication-reset')?.addEventListener('click', reset);
   function reset() {
     yearExpansion.clear();
     expansionContext = '';
@@ -292,7 +293,6 @@ function renderBibliography(items) {
     }
     const expandMatches = Boolean(query || keyword || refs.size || filter !== 'all' ||
       yearFilter !== 'all' || !isDefaultTopicSelection() || tagMatch === 'all');
-    const hideHistory = isDefaultTopicSelection();
     const matching = items.filter(item => {
       if (refs.size && !refs.has(item.id)) return false;
       if (keyword && !(item.keywords || []).includes(keyword)) return false;
@@ -300,7 +300,6 @@ function renderBibliography(items) {
       const tags = item.topics || [];
       if (!((refs.size || keyword) && !explicitTopicFilter)) {
         if (!selectedTopics.size) return false;
-        if (hideHistory && tags.includes('history')) return false;
         const selection = [...selectedTopics];
         if (tagMatch === 'all' && !selection.every(code => tags.includes(code))) return false;
         if (tagMatch === 'any' && !selection.some(code => tags.includes(code))) return false;
@@ -359,7 +358,7 @@ function renderBibliography(items) {
         meta.append(makeEl('span', 'bib-category', TYPE_NAMES[p.type] || 'Research output'));
         if (p.status && p.status !== TYPE_NAMES[p.type] &&
           !(p.type === 'preprint' && p.status === 'Preprint / working paper')) {
-          meta.append(makeEl('span', 'bib-status', p.status + (p.status === 'Accepted' && p.note ? ' · ' + p.note : '')));
+          meta.append(makeEl('span', 'bib-status', p.status === 'Accepted' && /^Accepted, /i.test(p.note) ? p.note.replace(/^Accepted, /i, 'Accepted · ') : p.status));
         }
         content.append(meta);
         const links = publicationLinks(p);
@@ -505,7 +504,7 @@ function renderBibliography(items) {
 async function initializePublications() {
   if (!document.getElementById('featured-publications') && !document.getElementById('publication-list')) return;
   try {
-    const response = await fetch('data/publications.json', { cache: 'no-cache' });
+    const response = await fetch('data/publications.json?v=20261220-87', { cache: 'no-cache' });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     if (!Array.isArray(data.items)) throw new Error('Invalid publication data');
