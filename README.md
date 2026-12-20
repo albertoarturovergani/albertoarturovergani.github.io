@@ -97,7 +97,7 @@ Google Scholar and Scopus metrics are entered manually in `cv.html`, and their m
 
 ## Downloadable PDF version of the CV
 
-A visitor-facing **Download full CV (PDF)** link is available on `cv.html` and near Education on `index.html`. The linked file is `assets/Alberto_Arturo_Vergani_CV.pdf`, currently a 23-page A4 rendering of the complete CV (as of 17 November 2026, without a personal portrait). It keeps the education, appointments, awards, talks, continuing training, research activities and art sections.
+A visitor-facing **Download full CV (PDF)** link is available on `cv.html` and near Education on `index.html`. The linked file is `assets/Alberto_Arturo_Vergani_CV.pdf`, currently a 34-page A4 rendering of the complete CV (20 December 2026, including a bibliography of 87 contributions). It keeps the education, appointments, awards, talks, continuing training, research activities and art sections.
 
 **Maintenance:** Updating `cv.html` does not automatically regenerate the PDF. Replace the PDF in `assets/` when the CV changes. You can also ask ChatGPT to regenerate it and update the repository. The PDF requires a separate update after substantive CV edits.
 
