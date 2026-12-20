@@ -96,12 +96,14 @@ function renderFeatured(items) {
 }
 
 const TOPIC_NAMES = Object.freeze({
+  "cognitive-science": "Cognitive science",
   "neuroscience": "Neuroscience",
   "computer-science": "Computer science & AI",
   "computational-intelligence": "Computational intelligence",
   "soft-computing": "Soft computing",
   "medical-informatics": "Medical informatics",
   "history": "History of science",
+  "brain-and-cognitive-resilience": "Brain and cognitive resilience",
   "brain-modelling": "Brain modelling & digital twins",
   "neuroengineering": "Neuroengineering",
   "education": "Education & outreach",
@@ -290,6 +292,7 @@ function renderBibliography(items) {
     }
     const expandMatches = Boolean(query || keyword || refs.size || filter !== 'all' ||
       yearFilter !== 'all' || !isDefaultTopicSelection() || tagMatch === 'all');
+    const hideHistory = isDefaultTopicSelection();
     const matching = items.filter(item => {
       if (refs.size && !refs.has(item.id)) return false;
       if (keyword && !(item.keywords || []).includes(keyword)) return false;
@@ -297,7 +300,7 @@ function renderBibliography(items) {
       const tags = item.topics || [];
       if (!((refs.size || keyword) && !explicitTopicFilter)) {
         if (!selectedTopics.size) return false;
-        if (!selectedTopics.has('history') && tags.includes('history')) return false;
+        if (hideHistory && tags.includes('history')) return false;
         const selection = [...selectedTopics];
         if (tagMatch === 'all' && !selection.every(code => tags.includes(code))) return false;
         if (tagMatch === 'any' && !selection.some(code => tags.includes(code))) return false;

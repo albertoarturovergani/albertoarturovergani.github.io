@@ -146,7 +146,11 @@
       "abstract": "",
       "bibtex": "@article{Vergani2026PredictiveCancellation,\n  author = {Vergani, Alberto A.},\n  title = {{Does predictive cancellation support sensorimotor resilience? From sensory discriminability to disturbance recovery}},\n  journal = {Biological Cybernetics},\n  year = {2026},\n  doi = {10.1007/s00422-026-01086-w},\n  note = {Accepted}\n}",
       "topics": [
-        "neuroscience"
+        "neuroscience",
+        "cognitive-science",
+        "neuroengineering",
+        "computer-science",
+        "brain-and-cognitive-resilience"
       ],
       "abstract_source": "",
       "abstract_license": "",
@@ -169,7 +173,8 @@
       "abstract": "",
       "bibtex": "@article{Vergani2026ShapeOfThought,\n  author = {Vergani, Alberto A.},\n  title = {{The Shape of Thought: Bernhard Riemann's Geistesmassen, Herbartian Psychology, and Representational Identity}},\n  journal = {History of Psychology},\n  year = {2026},\n  note = {Accepted, pending formatting changes}\n}",
       "topics": [
-        "history"
+        "history",
+        "cognitive-science"
       ],
       "abstract_source": "",
       "abstract_license": "",
@@ -380,7 +385,8 @@
       "abstract": "",
       "bibtex": "@article{rizzaLocatelli,\n  abstract = {},\n  author  = {Rizza, M. F. and Piseri, F. and \\textbf{Vergani, A. A.}},\n  title   = {Piera Locatelli (1900--1975)},\n  journal = {Journal of Neurology},\n  year    = {2026},\n  doi     = {accepted}\n}",
       "topics": [
-        "history"
+        "history",
+        "neuroscience"
       ],
       "abstract_source": "",
       "abstract_license": "",
@@ -468,7 +474,8 @@
         "computer-science",
         "brain-modelling",
         "cerebellum",
-        "schizophrenia"
+        "schizophrenia",
+        "brain-and-cognitive-resilience"
       ],
       "abstract_source": "",
       "abstract_license": "",
@@ -674,7 +681,8 @@
       "abstract": "",
       "bibtex": "@article{vergani2025hill,\n  abstract = {},\n  title={Archibald Vivian Hill (1886--1977)},\n  author={\\textbf{Vergani, Alberto Arturo}},\n  journal={Journal of Neurology},\n  volume={272},\n  number={3},\n  pages={190},\n  year={2025},\n  keywords = {history},\n  doi={https://doi.org/10.1007/s00415-025-12939-y},\n  publisher={Springer}\n}",
       "topics": [
-        "history"
+        "history",
+        "neuroscience"
       ],
       "abstract_source": "",
       "abstract_license": "",
