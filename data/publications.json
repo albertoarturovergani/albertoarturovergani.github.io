@@ -63,7 +63,8 @@
         "neuroengineering",
         "brain-stimulation",
         "tms-eeg"
-      ]
+      ],
+      "cvNumber": 54
     },
     {
       "id": "DeGrazia2027InSilicoCerebellarTMS",
@@ -96,7 +97,8 @@
         "cerebellum",
         "neuroengineering",
         "brain-stimulation"
-      ]
+      ],
+      "cvNumber": 73
     },
     {
       "id": "Peroni2027SCN1A",
@@ -127,6 +129,55 @@
         "brain-stimulation",
         "neurodevelopment",
         "epilepsy"
+      ],
+      "cvNumber": 55
+    },
+    {
+      "id": "Vergani2026PredictiveCancellation",
+      "type": "journal",
+      "status": "Accepted",
+      "year": 2026,
+      "title": "Does predictive cancellation support sensorimotor resilience? From sensory discriminability to disturbance recovery",
+      "authors": "Alberto A. Vergani",
+      "venue": "Biological Cybernetics",
+      "doi": "10.1007/s00422-026-01086-w",
+      "url": "https://doi.org/10.1007/s00422-026-01086-w",
+      "note": "",
+      "abstract": "",
+      "bibtex": "@article{Vergani2026PredictiveCancellation,\n  author = {Vergani, Alberto A.},\n  title = {{Does predictive cancellation support sensorimotor resilience? From sensory discriminability to disturbance recovery}},\n  journal = {Biological Cybernetics},\n  year = {2026},\n  doi = {10.1007/s00422-026-01086-w},\n  note = {Accepted}\n}",
+      "topics": [
+        "neuroscience"
+      ],
+      "abstract_source": "",
+      "abstract_license": "",
+      "abstract_license_url": "",
+      "repositories": [],
+      "videos": [],
+      "keywords": []
+    },
+    {
+      "id": "Vergani2026ShapeOfThought",
+      "type": "journal",
+      "status": "Accepted",
+      "year": 2026,
+      "title": "The Shape of Thought: Bernhard Riemann's Geistesmassen, Herbartian Psychology, and Representational Identity",
+      "authors": "Alberto A. Vergani",
+      "venue": "History of Psychology",
+      "doi": "",
+      "url": "",
+      "note": "pending formatting changes",
+      "abstract": "",
+      "bibtex": "@article{Vergani2026ShapeOfThought,\n  author = {Vergani, Alberto A.},\n  title = {{The Shape of Thought: Bernhard Riemann's Geistesmassen, Herbartian Psychology, and Representational Identity}},\n  journal = {History of Psychology},\n  year = {2026},\n  note = {Accepted, pending formatting changes}\n}",
+      "topics": [
+        "history"
+      ],
+      "abstract_source": "",
+      "abstract_license": "",
+      "abstract_license_url": "",
+      "repositories": [],
+      "videos": [],
+      "keywords": [
+        "history-of-neuroscience"
       ]
     },
     {
@@ -159,7 +210,8 @@
         "neural-dynamics",
         "neuroengineering",
         "digital-twins"
-      ]
+      ],
+      "cvNumber": 43
     },
     {
       "id": "Vergani_2026_Matteucci",
@@ -185,7 +237,8 @@
       "videos": [],
       "keywords": [
         "history-of-neuroscience"
-      ]
+      ],
+      "cvNumber": 78
     },
     {
       "id": "vergani2026lombroso",
@@ -211,7 +264,8 @@
       "videos": [],
       "keywords": [
         "history-of-neuroscience"
-      ]
+      ],
+      "cvNumber": 79
     },
     {
       "id": "amato2026gender",
@@ -243,7 +297,8 @@
         "visual-attention",
         "neuroengineering",
         "alzheimer-disease"
-      ]
+      ],
+      "cvNumber": 33
     },
     {
       "id": "vergani2026effective",
@@ -280,7 +335,8 @@
         "neuroengineering",
         "brain-stimulation",
         "tms-eeg"
-      ]
+      ],
+      "cvNumber": 56
     },
     {
       "id": "Vrizzietal2026",
@@ -307,7 +363,8 @@
       "videos": [],
       "keywords": [
         "machine-learning"
-      ]
+      ],
+      "cvNumber": 80
     },
     {
       "id": "rizzaLocatelli",
@@ -332,7 +389,8 @@
       "videos": [],
       "keywords": [
         "history-of-neuroscience"
-      ]
+      ],
+      "cvNumber": 82
     },
     {
       "id": "mazzeo2026towards",
@@ -359,7 +417,8 @@
       "keywords": [
         "cognitive-decline",
         "alzheimer-disease"
-      ]
+      ],
+      "cvNumber": 31
     },
     {
       "id": "Faris2026_cellalterations_prep",
@@ -388,7 +447,8 @@
         "cerebellum",
         "schizophrenia",
         "predictive-modelling"
-      ]
+      ],
+      "cvNumber": 51
     },
     {
       "id": "vergani_2026_SZ1",
@@ -427,7 +487,8 @@
         "atrophy",
         "spiking-networks",
         "neural-networks"
-      ]
+      ],
+      "cvNumber": 71
     },
     {
       "id": "amato2026normative",
@@ -461,7 +522,8 @@
         "neurodevelopment",
         "functional-connectivity",
         "autism"
-      ]
+      ],
+      "cvNumber": 44
     },
     {
       "id": "Lomi2026GRIN",
@@ -497,7 +559,8 @@
         "epilepsy",
         "tms-eeg",
         "functional-connectivity"
-      ]
+      ],
+      "cvNumber": 83
     },
     {
       "id": "conforti2026prinNEATMOVE",
@@ -531,7 +594,8 @@
         "neuroengineering",
         "brain-stimulation",
         "dosimetry"
-      ]
+      ],
+      "cvNumber": 72
     },
     {
       "id": "Vergani2026DeepNuclei",
@@ -564,7 +628,8 @@
         "cerebellum",
         "schizophrenia",
         "dopamine"
-      ]
+      ],
+      "cvNumber": 70
     },
     {
       "id": "Mazzeo2025",
@@ -592,7 +657,8 @@
       "keywords": [
         "cognitive-decline",
         "neuroengineering"
-      ]
+      ],
+      "cvNumber": 30
     },
     {
       "id": "vergani2025hill",
@@ -617,7 +683,8 @@
       "videos": [],
       "keywords": [
         "history-of-neuroscience"
-      ]
+      ],
+      "cvNumber": 75
     },
     {
       "id": "amato2025digital",
@@ -653,7 +720,8 @@
         "cognitive-decline",
         "alzheimer-disease",
         "digital-twins"
-      ]
+      ],
+      "cvNumber": 39
     },
     {
       "id": "vergani2025erp",
@@ -692,7 +760,8 @@
         "neuroimaging",
         "erp",
         "neuroengineering"
-      ]
+      ],
+      "cvNumber": 16
     },
     {
       "id": "taddeini2025extended",
@@ -720,7 +789,8 @@
       "keywords": [
         "eeg",
         "neural-dynamics"
-      ]
+      ],
+      "cvNumber": 42
     },
     {
       "id": "vergani2025galvani",
@@ -746,7 +816,8 @@
       "videos": [],
       "keywords": [
         "history-of-neuroscience"
-      ]
+      ],
+      "cvNumber": 77
     },
     {
       "id": "amato2025personalized",
@@ -783,7 +854,8 @@
         "alzheimer-disease",
         "atrophy",
         "digital-twins"
-      ]
+      ],
+      "cvNumber": 38
     },
     {
       "id": "vergani2025stein",
@@ -811,7 +883,8 @@
       "keywords": [
         "neuroengineering",
         "history-of-neuroscience"
-      ]
+      ],
+      "cvNumber": 81
     },
     {
       "id": "degrazia2025cns",
@@ -840,7 +913,8 @@
       "keywords": [
         "computational-models",
         "cerebellum"
-      ]
+      ],
+      "cvNumber": 45
     },
     {
       "id": "farisMnesis2025dopamineA",
@@ -868,7 +942,8 @@
       "keywords": [
         "cerebellum",
         "schizophrenia"
-      ]
+      ],
+      "cvNumber": 46
     },
     {
       "id": "VerganiEbrains2025SchizoCerebellum",
@@ -900,7 +975,8 @@
         "cerebellum",
         "schizophrenia",
         "brain-resilience"
-      ]
+      ],
+      "cvNumber": 68
     },
     {
       "id": "faris2025cerebellar",
@@ -931,7 +1007,8 @@
         "schizophrenia",
         "neural-dynamics",
         "dopamine"
-      ]
+      ],
+      "cvNumber": 50
     },
     {
       "id": "Faris2025CerebellarDopamine",
@@ -962,7 +1039,8 @@
         "schizophrenia",
         "neural-dynamics",
         "dopamine"
-      ]
+      ],
+      "cvNumber": 49
     },
     {
       "id": "vergani2025dcp25",
@@ -1004,7 +1082,8 @@
         "schizophrenia",
         "neural-dynamics",
         "brain-resilience"
-      ]
+      ],
+      "cvNumber": 66
     },
     {
       "id": "vergani2025neurobridge",
@@ -1036,7 +1115,8 @@
         "cerebellum",
         "schizophrenia",
         "brain-resilience"
-      ]
+      ],
+      "cvNumber": 67
     },
     {
       "id": "amato2025cns",
@@ -1070,7 +1150,8 @@
         "alzheimer-disease",
         "atrophy",
         "digital-twins"
-      ]
+      ],
+      "cvNumber": 37
     },
     {
       "id": "Faris2025_SIF",
@@ -1103,7 +1184,8 @@
         "schizophrenia",
         "neural-dynamics",
         "dopamine"
-      ]
+      ],
+      "cvNumber": 47
     },
     {
       "id": "vergani2025mnesys",
@@ -1135,7 +1217,8 @@
         "cerebellum",
         "schizophrenia",
         "atrophy"
-      ]
+      ],
+      "cvNumber": 63
     },
     {
       "id": "farisMnesis2025dopamineB",
@@ -1165,7 +1248,8 @@
         "cerebellum",
         "schizophrenia",
         "dopamine"
-      ]
+      ],
+      "cvNumber": 48
     },
     {
       "id": "vergani2025cobrain",
@@ -1197,7 +1281,8 @@
         "cerebellum",
         "schizophrenia",
         "brain-resilience"
-      ]
+      ],
+      "cvNumber": 65
     },
     {
       "id": "vergani2025cns",
@@ -1229,7 +1314,8 @@
         "cerebellum",
         "schizophrenia",
         "brain-resilience"
-      ]
+      ],
+      "cvNumber": 64
     },
     {
       "id": "vergani2025saccadic",
@@ -1260,7 +1346,8 @@
         "computational-models",
         "cerebellum",
         "schizophrenia"
-      ]
+      ],
+      "cvNumber": 69
     },
     {
       "id": "peroni2025eccn",
@@ -1291,7 +1378,8 @@
         "brain-stimulation",
         "neurodevelopment",
         "epilepsy"
-      ]
+      ],
+      "cvNumber": 53
     },
     {
       "id": "Peroni2025TMS_SCN1A",
@@ -1322,7 +1410,8 @@
         "brain-stimulation",
         "neurodevelopment",
         "epilepsy"
-      ]
+      ],
+      "cvNumber": 52
     },
     {
       "id": "taddeini2024dopaminergic",
@@ -1350,7 +1439,8 @@
       "keywords": [
         "dopamine",
         "parkinson-disease"
-      ]
+      ],
+      "cvNumber": 41
     },
     {
       "id": "vergani2024hans",
@@ -1378,7 +1468,8 @@
       "keywords": [
         "eeg",
         "history-of-neuroscience"
-      ]
+      ],
+      "cvNumber": 74
     },
     {
       "id": "vergani2024louis",
@@ -1406,7 +1497,8 @@
       "keywords": [
         "computational-models",
         "history-of-neuroscience"
-      ]
+      ],
+      "cvNumber": 76
     },
     {
       "id": "amato2024personalized",
@@ -1439,7 +1531,8 @@
         "eeg",
         "alzheimer-disease",
         "atrophy"
-      ]
+      ],
+      "cvNumber": 36
     },
     {
       "id": "Vergani2024FENS",
@@ -1471,7 +1564,8 @@
         "visual-attention",
         "erp",
         "neuroengineering"
-      ]
+      ],
+      "cvNumber": 27
     },
     {
       "id": "amato2024predicting",
@@ -1504,7 +1598,8 @@
         "neuroengineering",
         "alzheimer-disease",
         "predictive-modelling"
-      ]
+      ],
+      "cvNumber": 35
     },
     {
       "id": "vergani2024eventSINDEM",
@@ -1532,7 +1627,8 @@
       "keywords": [
         "cognitive-decline",
         "neuroengineering"
-      ]
+      ],
+      "cvNumber": 26
     },
     {
       "id": "vergani2024eventSIPF",
@@ -1564,7 +1660,8 @@
         "visual-attention",
         "erp",
         "neuroengineering"
-      ]
+      ],
+      "cvNumber": 25
     },
     {
       "id": "vergani2024erice",
@@ -1596,7 +1693,8 @@
         "cerebellum",
         "schizophrenia",
         "atrophy"
-      ]
+      ],
+      "cvNumber": 62
     },
     {
       "id": "mazzeo2023machine",
@@ -1627,7 +1725,8 @@
         "machine-learning",
         "alzheimer-disease",
         "predictive-modelling"
-      ]
+      ],
+      "cvNumber": 29
     },
     {
       "id": "lassi2023degradation",
@@ -1664,7 +1763,8 @@
         "eeg",
         "neuroimaging",
         "alzheimer-disease"
-      ]
+      ],
+      "cvNumber": 32
     },
     {
       "id": "ortone2023dopamine",
@@ -1699,7 +1799,8 @@
         "spiking-networks",
         "neural-networks",
         "parkinson-disease"
-      ]
+      ],
+      "cvNumber": 40
     },
     {
       "id": "Mazzeo2023",
@@ -1732,7 +1833,8 @@
         "neuroengineering",
         "alzheimer-disease",
         "predictive-modelling"
-      ]
+      ],
+      "cvNumber": 28
     },
     {
       "id": "vergani2023electrophysiology",
@@ -1762,7 +1864,8 @@
         "eeg",
         "visual-attention",
         "neural-dynamics"
-      ]
+      ],
+      "cvNumber": 20
     },
     {
       "id": "vergani2023erpsSIPF",
@@ -1792,7 +1895,8 @@
         "eeg",
         "visual-attention",
         "erp"
-      ]
+      ],
+      "cvNumber": 23
     },
     {
       "id": "vergani2023erpsSINDEM",
@@ -1822,7 +1926,8 @@
         "eeg",
         "visual-attention",
         "erp"
-      ]
+      ],
+      "cvNumber": 24
     },
     {
       "id": "vergani2023p300",
@@ -1851,7 +1956,8 @@
         "cognitive-decline",
         "eeg",
         "erp"
-      ]
+      ],
+      "cvNumber": 22
     },
     {
       "id": "vergani2023study",
@@ -1881,7 +1987,8 @@
         "eeg",
         "visual-attention",
         "erp"
-      ]
+      ],
+      "cvNumber": 21
     },
     {
       "id": "vergani2022solving",
@@ -1909,7 +2016,8 @@
         "machine-learning",
         "clustering",
         "soft-clustering"
-      ]
+      ],
+      "cvNumber": 10
     },
     {
       "id": "vergani2022electrophysiological",
@@ -1938,7 +2046,8 @@
         "cognitive-decline",
         "eeg",
         "visual-attention"
-      ]
+      ],
+      "cvNumber": 19
     },
     {
       "id": "vergani2022event",
@@ -1969,7 +2078,8 @@
         "visual-attention",
         "neural-dynamics",
         "erp"
-      ]
+      ],
+      "cvNumber": 18
     },
     {
       "id": "amato2022eeg",
@@ -2004,7 +2114,8 @@
         "neuroengineering",
         "alzheimer-disease",
         "digital-twins"
-      ]
+      ],
+      "cvNumber": 34
     },
     {
       "id": "vergani2022temporal",
@@ -2035,7 +2146,8 @@
         "eeg",
         "erp",
         "neuroengineering"
-      ]
+      ],
+      "cvNumber": 17
     },
     {
       "id": "vergani2021modulation",
@@ -2064,7 +2176,8 @@
         "computational-models",
         "visual-attention",
         "predictive-modelling"
-      ]
+      ],
+      "cvNumber": 59
     },
     {
       "id": "vergani2021simulating",
@@ -2096,7 +2209,8 @@
         "history-of-neuroscience",
         "predictive-modelling",
         "spiking-networks"
-      ]
+      ],
+      "cvNumber": 58
     },
     {
       "id": "huyck2020hot",
@@ -2126,7 +2240,8 @@
         "computational-models",
         "spiking-networks",
         "neural-networks"
-      ]
+      ],
+      "cvNumber": 60
     },
     {
       "id": "vergani2020resting",
@@ -2161,7 +2276,8 @@
         "neuroimaging",
         "fmri",
         "mri"
-      ]
+      ],
+      "cvNumber": 7
     },
     {
       "id": "vergani2020critical",
@@ -2191,7 +2307,8 @@
         "computational-models",
         "spiking-networks",
         "neural-networks"
-      ]
+      ],
+      "cvNumber": 57
     },
     {
       "id": "huyck2020hotPoster",
@@ -2220,7 +2337,8 @@
       "keywords": [
         "computational-models",
         "spiking-networks"
-      ]
+      ],
+      "cvNumber": 61
     },
     {
       "id": "temporal_classes_RS-fMRI",
@@ -2249,7 +2367,8 @@
         "neuroimaging",
         "fmri",
         "mri"
-      ]
+      ],
+      "cvNumber": 9
     },
     {
       "id": "gonella2019cloud",
@@ -2280,7 +2399,8 @@
         "machine-learning",
         "clustering",
         "soft-clustering"
-      ]
+      ],
+      "cvNumber": 14
     },
     {
       "id": "martinelli2019comparison",
@@ -2360,7 +2480,8 @@
         "neuroimaging",
         "fmri",
         "mri"
-      ]
+      ],
+      "cvNumber": 13
     },
     {
       "id": "vergani2018soft",
@@ -2396,7 +2517,8 @@
         "machine-learning",
         "clustering",
         "soft-clustering"
-      ]
+      ],
+      "cvNumber": 8
     },
     {
       "id": "vergani2018clustering",
@@ -2432,7 +2554,8 @@
         "fmri",
         "soft-clustering",
         "mri"
-      ]
+      ],
+      "cvNumber": 6
     },
     {
       "id": "vergani2018resting",
@@ -2471,7 +2594,8 @@
         "soft-clustering",
         "functional-connectivity",
         "mri"
-      ]
+      ],
+      "cvNumber": 5
     },
     {
       "id": "vergani2018contributions",
@@ -2513,7 +2637,8 @@
       "keywords": [
         "neuroimaging",
         "fmri"
-      ]
+      ],
+      "cvNumber": 11
     },
     {
       "id": "binaghi2017accuracy",
@@ -2544,7 +2669,8 @@
         "machine-learning",
         "clustering",
         "soft-clustering"
-      ]
+      ],
+      "cvNumber": 12
     },
     {
       "id": "vergani2017cluster",
@@ -2579,7 +2705,8 @@
         "clustering",
         "fmri",
         "soft-clustering"
-      ]
+      ],
+      "cvNumber": 4
     },
     {
       "id": "vergani2017quantitative",
@@ -2616,7 +2743,8 @@
       "keywords": [
         "machine-learning",
         "neuroimaging"
-      ]
+      ],
+      "cvNumber": 3
     },
     {
       "id": "vergani2016fsl",
@@ -2662,7 +2790,8 @@
       "keywords": [
         "machine-learning",
         "neuroimaging"
-      ]
+      ],
+      "cvNumber": 2
     },
     {
       "id": "vergani2014mscthesis",
@@ -2686,7 +2815,8 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "keywords": []
+      "keywords": [],
+      "cvNumber": 1
     },
     {
       "id": "vergani2012bscthesis",
@@ -2712,7 +2842,8 @@
       "videos": [],
       "keywords": [
         "cognitive-decline"
-      ]
+      ],
+      "cvNumber": 15
     }
   ]
 }

@@ -352,10 +352,11 @@ function renderBibliography(items) {
         article.id = `pub-${p.id.replace(/[^a-zA-Z0-9_-]/g, '-')}`;
         const content = makeEl('div', 'bib-item-content');
         const meta = makeEl('div', 'bib-item-meta');
+        if (p.cvNumber) meta.append(makeEl('span', 'bib-category', 'CV [' + p.cvNumber + ']'));
         meta.append(makeEl('span', 'bib-category', TYPE_NAMES[p.type] || 'Research output'));
         if (p.status && p.status !== TYPE_NAMES[p.type] &&
           !(p.type === 'preprint' && p.status === 'Preprint / working paper')) {
-          meta.append(makeEl('span', 'bib-status', p.status));
+          meta.append(makeEl('span', 'bib-status', p.status + (p.status === 'Accepted' && p.note ? ' · ' + p.note : '')));
         }
         content.append(meta);
         const links = publicationLinks(p);
