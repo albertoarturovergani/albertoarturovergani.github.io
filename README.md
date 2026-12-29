@@ -6,7 +6,7 @@ This is a lightweight static site hosted by GitHub Pages. It includes the comple
 
 ## Pages
 
-- `index.html` — homepage with research areas, latest news (events, videos and publications), recognition, scientific production, positions, teaching and tutoring, and contact links.
+- `index.html` — homepage with research areas, latest news (events, videos and publications), recognition, scientific production, teaching and tutoring, and contact links.
 - `cv.html` — **full academic CV**, with the same section structure as the research CV: Introduction; Prizes, Proposals and Fellowships; Academic Information (Positions, Collaborations, Visiting periods, Teaching, Tutoring, Commissions, Memberships, Chairing, Event Organization, Journals Engagement, References, Education); Presentations (Talks, Posters, Seminars); Continuous learning (Workshops, Schools, Courses); Extra Information (Programming skills, Third mission, other academic and non-academic activities); Neuroscience Art; Scientific Outcomes.
 - `publications.html` — complete BibTeX-based bibliography, filterable by **topic, publication type and year**, with text search. Topics can overlap.
 - `neural-turing-lab.html` — interactive Neural Turing Patterns SNN laboratory, linked from `cv.html#neural-turing-patterns`, with **51,200 neurons (160 × 160 E and 160 × 160 I)** and **Sharp / Smooth** display modes. It offers four spiking neuron models (LIF, adaptive LIF, Izhikevich and Hodgkin–Huxley), six presets (**Spots, Labyrinth, Islands, Traveling waves, Spiral waves, Brunel-balanced**), adjustable E→E / E→I / I→E / I→I coupling, local and inhibitory radii, delay, characteristic conduction speed, and a Gaussian central stimulation input. It also includes visualization-only 2D / 3D height-map / rolled-sheet modes, rotatable 3D projection, relief and roll controls, and palette / hue / contrast adjustments; the PNG export reflects the selected view, and JSON records the display settings.
@@ -77,7 +77,7 @@ Original talk abstracts can be linked through `abstract_source_url`. Add an `abs
 ## Update the CV or homepage
 
 - `cv.html` is the detailed HTML curriculum. When the CV changes, edit this file in GitHub or supply a revised source for conversion. The public CV PDF includes the signed bilingual declaration on its last page. The original ZIP, personal photograph, standalone signature image and private drafting files remain outside this repository.
-- `index.html` summarises positions, teaching, tutoring and scientific production. Education is available in the full CV. Keep this homepage in sync with the detailed CV.
+- `index.html` summarises scientific production, teaching and tutoring. Positions and education are available in the full CV. Keep this homepage in sync with the detailed CV.
 - `assets/style.css` and `assets/main.js` contain styling, menu and filtering. The three `assets/*.webp` files are the author's neuroscience artwork, **not** personal photographs.
 
 ## Deployment
@@ -143,7 +143,7 @@ The parser in `scripts/build_data.py` retains the exact BibTeX block for each in
 
 ## November 2026 refinements: discoverability and communication
 
-- The homepage shows Teaching and Tutoring between Positions and Contact details. The Brain Art prize entries link to the artwork descriptions in the full CV. Count each student once across thesis and internship records. Keep the hours in the homepage, full CV and PDF in sync. Include scheduled hours separately and exclude activities without a recorded duration.
+- The homepage shows Teaching and Tutoring between Scientific Production and Contact details. The Brain Art prize entries link to the artwork descriptions in the full CV. Count each student once across thesis and internship records. Keep the hours in the homepage, full CV and PDF in sync. Include scheduled hours separately and exclude activities without a recorded duration.
 - The full CV lists the four qualifications in `cv.html#education`.
 - `Recognition` now lists all seven prizes and five winning proposals from the Full CV, with available links. Fellowships remain in the detailed CV.
 - Publications are searchable by **partial or full title**, with word suggestions derived from real publication titles. The title search sits under the topic filters.
