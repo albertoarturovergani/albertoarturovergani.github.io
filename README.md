@@ -76,7 +76,7 @@ Original talk abstracts can be linked through `abstract_source_url`. Add an `abs
 
 ## Update the CV or homepage
 
-- `cv.html` is the detailed HTML curriculum. When the CV changes, edit this file in GitHub or supply a revised source for conversion. The full original ZIP, personal photograph, signature and private drafting files **are not committed**.
+- `cv.html` is the detailed HTML curriculum. When the CV changes, edit this file in GitHub or supply a revised source for conversion. The public CV PDF includes the signed bilingual declaration on its last page. The original ZIP, personal photograph, standalone signature image and private drafting files remain outside this repository.
 - `index.html` contains the featured education cards, current position and career summary. Keep this homepage in sync with the detailed CV.
 - `assets/style.css` and `assets/main.js` contain styling, menu and filtering. The three `assets/*.webp` files are the author's neuroscience artwork, **not** personal photographs.
 
