@@ -36,16 +36,16 @@
     {
       "id": "Lionti2027AuditoryArtifact",
       "type": "conference",
-      "status": "Planned / verify acceptance",
+      "status": "Draft abstract (acceptance unconfirmed)",
       "year": 2027,
       "title": "Auditory Artifact Control in Pediatric TMS-EEG: A Study Protocol Comparing Standard Masking with Attention-Based Visual Engagement",
       "authors": "A. Lionti, G. Peroni, A. A. Vergani, C. Bruscagli, A. Mazzoni, R. Guerrini, A. Grippo, S. Balestrini",
       "venue": "7th International Brain Stimulation Conference",
       "doi": "",
       "url": "",
-      "note": "Conference abstract",
+      "note": "Draft abstract prepared in September 2026 for Lyon, 21–24 February 2027. Acceptance unconfirmed",
       "abstract": "",
-      "bibtex": "@inproceedings{Lionti2027AuditoryArtifact,\n  abstract = {},\n  author    = {Lionti, A. and Peroni, G. and \\textbf{Vergani, A. A.} and Bruscagli, C. and Mazzoni, A. and Guerrini, R. and Grippo, A. and Balestrini, S.},\n  title     = {Auditory Artifact Control in Pediatric {TMS-EEG}: A Study Protocol Comparing Standard Masking with Attention-Based Visual Engagement},\n  booktitle = {7th International Brain Stimulation Conference},\n  address   = {Lyon, France},\n  month     = {February},\n  year      = {2027},\n  note      = {Conference abstract}\n}",
+      "bibtex": "@inproceedings{Lionti2027AuditoryArtifact,\n  abstract = {},\n  author    = {Lionti, A. and Peroni, G. and \\textbf{Vergani, A. A.} and Bruscagli, C. and Mazzoni, A. and Guerrini, R. and Grippo, A. and Balestrini, S.},\n  title     = {Auditory Artifact Control in Pediatric {TMS-EEG}: A Study Protocol Comparing Standard Masking with Attention-Based Visual Engagement},\n  booktitle = {7th International Brain Stimulation Conference},\n  address   = {Lyon, France},\n  month     = {February},\n  year      = {2027},\n  note      = {Draft abstract prepared in September 2026 for Lyon, 21--24 February 2027. Acceptance unconfirmed}\n}",
       "topics": [
         "neuroscience",
         "neuroengineering",
@@ -103,16 +103,16 @@
     {
       "id": "Peroni2027SCN1A",
       "type": "conference",
-      "status": "Planned / verify acceptance",
+      "status": "Draft abstract (acceptance unconfirmed)",
       "year": 2027,
       "title": "Transcranial Magnetic Stimulation (TMS) Measures Across the SCN1A-Related Epilepsy Spectrum",
       "authors": "G. Peroni, A. A. Vergani, C. Bruscagli, A. Lionti, F. Brandizzi, M. Lenge, G. Salvestrini, R. Guerrini, A. Mazzoni, A. Grippo, S. Balestrini",
       "venue": "7th International Brain Stimulation Conference",
       "doi": "",
       "url": "",
-      "note": "Conference abstract",
+      "note": "Draft abstract prepared in September 2026 for Lyon, 21–24 February 2027. Acceptance unconfirmed",
       "abstract": "",
-      "bibtex": "@inproceedings{Peroni2027SCN1A,\n  abstract = {},\n  author    = {Peroni, G. and \\textbf{Vergani, A. A.} and Bruscagli, C. and Lionti, A. and Brandizzi, F. and Lenge, M. and Salvestrini, G. and Guerrini, R. and Mazzoni, A. and Grippo, A. and Balestrini, S.},\n  title     = {Transcranial Magnetic Stimulation ({TMS}) Measures Across the {SCN1A}-Related Epilepsy Spectrum},\n  booktitle = {7th International Brain Stimulation Conference},\n  address   = {Lyon, France},\n  month     = {February},\n  year      = {2027},\n  note      = {Conference abstract}\n}",
+      "bibtex": "@inproceedings{Peroni2027SCN1A,\n  abstract = {},\n  author    = {Peroni, G. and \\textbf{Vergani, A. A.} and Bruscagli, C. and Lionti, A. and Brandizzi, F. and Lenge, M. and Salvestrini, G. and Guerrini, R. and Mazzoni, A. and Grippo, A. and Balestrini, S.},\n  title     = {Transcranial Magnetic Stimulation ({TMS}) Measures Across the {SCN1A}-Related Epilepsy Spectrum},\n  booktitle = {7th International Brain Stimulation Conference},\n  address   = {Lyon, France},\n  month     = {February},\n  year      = {2027},\n  note      = {Draft abstract prepared in September 2026 for Lyon, 21--24 February 2027. Acceptance unconfirmed}\n}",
       "topics": [
         "neuroscience",
         "neuroengineering",
@@ -289,13 +289,13 @@
       "status": "Journal article",
       "year": 2026,
       "title": "Effective correction of extreme capacitive artifacts in TMS-EEG via windowed detrending",
-      "authors": "Alberto Arturo Vergani, Giulio Peroni, Camilla Bruscagli, Alessia Lionti, Flavia Brandizzi, Matteo Lenge, Giovanni Salvestrini, Diego Jiménez-Jiménez, Silvia Casarotto, Mario Rosanova, et al.",
+      "authors": "Alberto Arturo Vergani, G. Peroni, C. Bruscagli, A. Lionti, F. Brandizzi, M. Lenge, G. Salvestrini, D. Jiménez-Jiménez, S. Casarotto, M. Rosanova, A. Mazzoni, R. Guerrini, A. Grippo, S. Balestrini",
       "venue": "Journal of Neural Engineering",
       "doi": "10.1088/1741-2552/ae668e",
       "url": "https://iopscience.iop.org/article/10.1088/1741-2552/ae668e/meta",
       "note": "",
       "abstract": "Objective. transcranial magnetic stimulation (TMS) combined with electroencephalography enables non-invasive assessment of cortical excitability and connectivity through TMS-evoked potentials (TEPs), but it is highly susceptible to artifacts that can obscure genuine neural activity. Among these, capacitive artifacts at the electrode-scalp interface are particularly challenging as they can dominate the post-stimulus signal with sharp voltage deflections and long-lasting drifts. This study evaluated the effectiveness of windowed detrending methods for correcting capacitive artifacts, especially when online hardware mitigation is insufficient.\n\nApproach. we systematically compared non-windowed detrending models against windowed approaches that separately model the rise (charging) and decay (discharging) phases of the artifact. We applied these methods to multiple datasets acquired across two centers using different hardware configurations. Performance was benchmarked against a cleaning strategy based on independent component analysis (ICA), spanning mild to extreme capacitive artifact conditions.\n\nMain results. ICA effectively corrected mild artifacts but was inadequate in moderate-to-severe cases, often suppressing physiological components or leaving substantial residual contamination. In contrast, model-based detrending, particularly windowed methods, robustly corrected extreme artifacts. Temporal segmentation improved parameter estimation and removal of nonlinear trends. Among the tested methods, windowed polynomial detrending showed a slight advantage, likely due to its greater flexibility in capturing complex artifact shapes.\n\nSignificance. although optimal TMS-compatible hardware and rigorous online prevention remain essential, windowed detrending provides a robust offline correction strategy when severe capacitive artifacts persist. This approach improves data quality and supports more reliable interpretation of TEPs in studies where ideal acquisition conditions cannot be fully achieved.",
-      "bibtex": "@article{vergani2026effective,\n  abstract = {\n    Objective. transcranial magnetic stimulation (TMS) combined with electroencephalography enables\n    non-invasive assessment of cortical excitability and connectivity through TMS-evoked potentials\n    (TEPs), but it is highly susceptible to artifacts that can obscure genuine neural activity.\n    Among these, capacitive artifacts at the electrode-scalp interface are particularly challenging\n    as they can dominate the post-stimulus signal with sharp voltage deflections and long-lasting\n    drifts. This study evaluated the effectiveness of windowed detrending methods for correcting\n    capacitive artifacts, especially when online hardware mitigation is insufficient.\n\n    Approach. we systematically compared non-windowed detrending models against windowed approaches\n    that separately model the rise (charging) and decay (discharging) phases of the artifact. We\n    applied these methods to multiple datasets acquired across two centers using different hardware\n    configurations. Performance was benchmarked against a cleaning strategy based on independent\n    component analysis (ICA), spanning mild to extreme capacitive artifact conditions.\n\n    Main results. ICA effectively corrected mild artifacts but was inadequate in moderate-to-severe\n    cases, often suppressing physiological components or leaving substantial residual contamination.\n    In contrast, model-based detrending, particularly windowed methods, robustly corrected extreme\n    artifacts. Temporal segmentation improved parameter estimation and removal of nonlinear trends.\n    Among the tested methods, windowed polynomial detrending showed a slight advantage, likely due\n    to its greater flexibility in capturing complex artifact shapes.\n\n    Significance. although optimal TMS-compatible hardware and rigorous online prevention remain\n    essential, windowed detrending provides a robust offline correction strategy when severe\n    capacitive artifacts persist. This approach improves data quality and supports more reliable\n    interpretation of TEPs in studies where ideal acquisition conditions cannot be fully achieved.\n  },\n  title={Effective correction of extreme capacitive artifacts in TMS-EEG via windowed detrending},\n  author={\\textbf{Vergani, Alberto Arturo} and Peroni, Giulio and Bruscagli, Camilla and Lionti, Alessia and Brandizzi, Flavia and Lenge, Matteo and Salvestrini, Giovanni and Jim{\\'e}nez-Jim{\\'e}nez, Diego and Casarotto, Silvia and Rosanova, Mario and others},\n  journal={Journal of Neural Engineering},\n  publisher    = {IOP},\n  year={2026},\n  month={5},\n  year = 2026,\n  doi = {10.1088/1741-2552/ae668e},\n  url = {https://iopscience.iop.org/article/10.1088/1741-2552/ae668e/meta}\n}",
+      "bibtex": "@article{vergani2026effective,\n  abstract = {\n    Objective. transcranial magnetic stimulation (TMS) combined with electroencephalography enables\n    non-invasive assessment of cortical excitability and connectivity through TMS-evoked potentials\n    (TEPs), but it is highly susceptible to artifacts that can obscure genuine neural activity.\n    Among these, capacitive artifacts at the electrode-scalp interface are particularly challenging\n    as they can dominate the post-stimulus signal with sharp voltage deflections and long-lasting\n    drifts. This study evaluated the effectiveness of windowed detrending methods for correcting\n    capacitive artifacts, especially when online hardware mitigation is insufficient.\n\n    Approach. we systematically compared non-windowed detrending models against windowed approaches\n    that separately model the rise (charging) and decay (discharging) phases of the artifact. We\n    applied these methods to multiple datasets acquired across two centers using different hardware\n    configurations. Performance was benchmarked against a cleaning strategy based on independent\n    component analysis (ICA), spanning mild to extreme capacitive artifact conditions.\n\n    Main results. ICA effectively corrected mild artifacts but was inadequate in moderate-to-severe\n    cases, often suppressing physiological components or leaving substantial residual contamination.\n    In contrast, model-based detrending, particularly windowed methods, robustly corrected extreme\n    artifacts. Temporal segmentation improved parameter estimation and removal of nonlinear trends.\n    Among the tested methods, windowed polynomial detrending showed a slight advantage, likely due\n    to its greater flexibility in capturing complex artifact shapes.\n\n    Significance. although optimal TMS-compatible hardware and rigorous online prevention remain\n    essential, windowed detrending provides a robust offline correction strategy when severe\n    capacitive artifacts persist. This approach improves data quality and supports more reliable\n    interpretation of TEPs in studies where ideal acquisition conditions cannot be fully achieved.\n  },\n  title={Effective correction of extreme capacitive artifacts in TMS-EEG via windowed detrending},\n  author={\\textbf{Vergani, Alberto Arturo} and Peroni, G. and Bruscagli, C. and Lionti, A. and Brandizzi, F. and Lenge, M. and Salvestrini, G. and Jiménez-Jiménez, D. and Casarotto, S. and Rosanova, M. and Mazzoni, A. and Guerrini, R. and Grippo, A. and Balestrini, S.},\n  journal={Journal of Neural Engineering},\n  publisher={IOP},\n  volume={23},\n  number={3},\n  pages={036009},\n  year={2026},\n  month=may,\n  doi={10.1088/1741-2552/ae668e},\n  url={https://iopscience.iop.org/article/10.1088/1741-2552/ae668e/meta}\n}",
       "topics": [
         "neuroscience",
         "computer-science",
@@ -309,7 +309,11 @@
       "repositories": [
         {
           "url": "https://github.com/albertoarturovergani/windowedDetrend",
-          "label": "GitHub"
+          "label": "windowedDetrend"
+        },
+        {
+          "url": "https://github.com/albertoarturovergani/TMSpathPipeline",
+          "label": "TMSpathPipeline"
         }
       ],
       "videos": [],
@@ -539,16 +543,16 @@
     {
       "id": "Lomi2026GRIN",
       "type": "conference",
-      "status": "Conference abstract",
+      "status": "Poster presented in Lucca",
       "year": 2026,
-      "title": "Altered Cortical Reactivity and Functional Connectivity in GRIN-Related Neurodevelopmental Disorders: A TMS–EEG Study",
+      "title": "Altered Cortical Reactivity and Oscillatory Dynamics in GRIN-Related Neurodevelopmental Disorders: A TMS–EEG Study",
       "authors": "Francesco Lomi, Giulio Peroni, Alessia Lionti, Camilla Bruscagli, Alberto Arturo Vergani, Alberto Mazzoni, Renzo Guerrini, Antonello Grippo, Simona Balestrini",
       "venue": "Transcranial Brain Stimulation in Cognitive Neuroscience Workshop (TBS-CNW 2026)",
       "doi": "",
       "url": "https://tbs-cnw.imtlucca.it/",
-      "note": "Conference abstract, December 2–4, 2026",
+      "note": "Poster presented at IMT School for Advanced Studies Lucca, Italy, 2–4 December 2026",
       "abstract": "",
-      "bibtex": "@inproceedings{Lomi2026GRIN,\n  abstract = {},\n  author = {Lomi, Francesco and Peroni, Giulio and\n            Lionti, Alessia and Bruscagli, Camilla and\n            \\textbf{Vergani, Alberto Arturo} and Mazzoni, Alberto and\n            Guerrini, Renzo and Grippo, Antonello and\n            Balestrini, Simona},\n  title = {Altered Cortical Reactivity and Functional\n           Connectivity in {GRIN}-Related\n           Neurodevelopmental Disorders:\n           A {TMS--EEG} Study},\n  booktitle = {Transcranial Brain Stimulation in\n               Cognitive Neuroscience Workshop\n               ({TBS-CNW} 2026)},\n  year = {2026},\n  month = dec,\n  address = {Lucca, Italy},\n  organization = {IMT School for Advanced Studies Lucca},\n  note = {Conference abstract, December 2--4, 2026},\n  url = {https://tbs-cnw.imtlucca.it/}\n}",
+      "bibtex": "@inproceedings{Lomi2026GRIN,\n  abstract = {},\n  author = {Lomi, Francesco and Peroni, Giulio and\n            Lionti, Alessia and Bruscagli, Camilla and\n            \\textbf{Vergani, Alberto Arturo} and Mazzoni, Alberto and\n            Guerrini, Renzo and Grippo, Antonello and\n            Balestrini, Simona},\n  title = {Altered Cortical Reactivity and Oscillatory Dynamics in {GRIN}-Related Neurodevelopmental Disorders: A {TMS--EEG} Study},\n  booktitle = {Transcranial Brain Stimulation in Cognitive Neuroscience Workshop ({TBS-CNW} 2026)},\n  year = {2026},\n  month = dec,\n  address = {Lucca, Italy},\n  organization = {IMT School for Advanced Studies Lucca},\n  note = {Poster presented at IMT School for Advanced Studies Lucca, Italy, 2--4 December 2026},\n  url = {https://tbs-cnw.imtlucca.it/}\n}",
       "topics": [
         "neuroscience",
         "neuroengineering",
@@ -559,7 +563,12 @@
       "abstract_source": "",
       "abstract_license": "",
       "abstract_license_url": "",
-      "repositories": [],
+      "repositories": [
+        {
+          "url": "https://github.com/albertoarturovergani/TMSpathPipeline",
+          "label": "TMSpathPipeline"
+        }
+      ],
       "videos": [],
       "cvNumber": 83,
       "keywords": [
@@ -569,8 +578,7 @@
         "brain-stimulation",
         "neurodevelopment",
         "epilepsy",
-        "tms-eeg",
-        "functional-connectivity"
+        "tms-eeg"
       ]
     },
     {
@@ -640,6 +648,46 @@
         "cerebellum",
         "schizophrenia",
         "dopamine"
+      ]
+    },
+    {
+      "id": "Peroni2026LuccaSCN1A",
+      "type": "conference",
+      "status": "Poster presented in Lucca",
+      "year": 2026,
+      "title": "TMS-EEG measures across the SCN1A-related epilepsy spectrum",
+      "authors": "G. Peroni, A. A. Vergani, C. Bruscagli, A. Lionti, F. Brandizzi, M. Lenge, A. Mazzoni, A. Grippo, R. Guerrini, S. Balestrini",
+      "venue": "Transcranial Brain Stimulation in Cognitive Neuroscience Workshop (TBS-CNW 2026)",
+      "doi": "",
+      "url": "https://tbs-cnw.imtlucca.it/",
+      "note": "Poster presented at IMT School for Advanced Studies Lucca, Italy, 2–4 December 2026",
+      "abstract": "",
+      "bibtex": "@inproceedings{Peroni2026LuccaSCN1A,\n  abstract = {},\n  author = {Peroni, G. and \\textbf{Vergani, A. A.} and Bruscagli, C. and Lionti, A. and Brandizzi, F. and Lenge, M. and Mazzoni, A. and Grippo, A. and Guerrini, R. and Balestrini, S.},\n  title = {{TMS-EEG} measures across the {SCN1A}-related epilepsy spectrum},\n  booktitle = {Transcranial Brain Stimulation in Cognitive Neuroscience Workshop ({TBS-CNW} 2026)},\n  year = {2026},\n  month = dec,\n  address = {Lucca, Italy},\n  organization = {IMT School for Advanced Studies Lucca},\n  note = {Poster presented at IMT School for Advanced Studies Lucca, Italy, 2--4 December 2026},\n  url = {https://tbs-cnw.imtlucca.it/}\n}",
+      "topics": [
+        "neuroscience",
+        "neuroengineering",
+        "eeg",
+        "brain-stimulation",
+        "neurodevelopment"
+      ],
+      "abstract_source": "",
+      "abstract_license": "",
+      "abstract_license_url": "",
+      "repositories": [
+        {
+          "url": "https://github.com/albertoarturovergani/TMSpathPipeline",
+          "label": "TMSpathPipeline"
+        }
+      ],
+      "videos": [],
+      "cvNumber": 88,
+      "keywords": [
+        "eeg",
+        "neuroengineering",
+        "brain-stimulation",
+        "neurodevelopment",
+        "epilepsy",
+        "tms-eeg"
       ]
     },
     {
@@ -926,6 +974,43 @@
       "keywords": [
         "computational-models",
         "cerebellum"
+      ]
+    },
+    {
+      "id": "Peroni2025TMS_SCN1A",
+      "type": "conference",
+      "status": "Published conference abstract",
+      "year": 2025,
+      "title": "Assessment of cortical excitability in SCN1A-related epilepsies using Transcranial Magnetic Stimulation",
+      "authors": "G. Peroni, A. A. Vergani, C. Bruscagli, A. Lionti, F. Brandizzi, M. Lenge, G. Salvestrini, A. Mazzoni, A. Grippo, R. Guerrini, S. Balestrini",
+      "venue": "36th International Epilepsy Congress, Lisbon (abstract 1965). Epilepsia 66, Suppl. 4, S567",
+      "doi": "",
+      "url": "https://www.ilae.org/files/dmfile/iec2025_abstract-book.pdf#page=788",
+      "note": "Abstract 1965, Lisbon, 30 August–3 September 2025. Published in Epilepsia 66, Supplement 4, S567",
+      "abstract": "",
+      "bibtex": "@inproceedings{Peroni2025TMS_SCN1A,\n  abstract = {},\n  author = {Peroni, G. and \\textbf{Vergani, A. A.} and Bruscagli, C. and Lionti, A. and Brandizzi, F. and Lenge, M. and Salvestrini, G. and Mazzoni, A. and Grippo, A. and Guerrini, R. and Balestrini, S.},\n  title = {Assessment of cortical excitability in {SCN1A}-related epilepsies using Transcranial Magnetic Stimulation},\n  booktitle = {36th International Epilepsy Congress},\n  journal = {Epilepsia},\n  volume = {66},\n  number = {Suppl. 4},\n  pages = {S567},\n  year = {2025},\n  address = {Lisbon, Portugal},\n  organization = {International League Against Epilepsy (ILAE)},\n  note = {Abstract 1965, Lisbon, 30 August--3 September 2025. Published in Epilepsia 66, Supplement 4, S567},\n  url = {https://www.ilae.org/files/dmfile/iec2025_abstract-book.pdf#page=788},\n  keywords = {TMS, EEG, EMG, SCN1A, Dravet Syndrome, GEFS+, cortical excitability, epilepsy biomarkers}\n}",
+      "topics": [
+        "neuroscience",
+        "neuroengineering",
+        "brain-stimulation",
+        "neurodevelopment"
+      ],
+      "abstract_source": "",
+      "abstract_license": "",
+      "abstract_license_url": "",
+      "repositories": [
+        {
+          "url": "https://github.com/albertoarturovergani/TMSpathPipeline",
+          "label": "TMSpathPipeline"
+        }
+      ],
+      "videos": [],
+      "cvNumber": 52,
+      "keywords": [
+        "neuroengineering",
+        "brain-stimulation",
+        "neurodevelopment",
+        "epilepsy"
       ]
     },
     {
@@ -1364,16 +1449,16 @@
     {
       "id": "peroni2025eccn",
       "type": "conference",
-      "status": "Conference abstract",
+      "status": "Published conference abstract",
       "year": 2025,
-      "title": "Transcranial Magnetic Stimulation (TMS) Measurements in SCN1A-related Epilepsies",
-      "authors": "G. Peroni, A. A. Vergani, C. Bruscagli, A. Lionti, F. Brandizzi, M. Lenge, R. Guerrini, A. Grippo, S. Balestrini",
-      "venue": "Proceedings of the 20th European Conference on Clinical Neurophysiology (ECCN)",
-      "doi": "",
-      "url": "https://www.eccn2025-london.com",
-      "note": "",
+      "title": "Transcranial Magnetic Stimulation (TMS) measurements in SCN1A-related epilepsies",
+      "authors": "G. Peroni, A. A. Vergani, C. Bruscagli, A. Lionti, F. Brandizzi, G. Salvestrini, M. Lenge, R. Guerrini, A. Grippo, S. Balestrini",
+      "venue": "19th European Congress of Clinical Neurophysiology, London (OP 30). Clinical Neurophysiology 185 (2026), 2111350",
+      "doi": "10.1016/j.clinph.2025.2111350",
+      "url": "https://doi.org/10.1016/j.clinph.2025.2111350",
+      "note": "London, 9–12 September 2025. OP 30, abstract published in Clinical Neurophysiology 185 (2026), 2111350",
       "abstract": "",
-      "bibtex": "@inproceedings{peroni2025eccn,\n  abstract = {},\n  title        = {Transcranial Magnetic Stimulation (TMS) Measurements in SCN1A-related Epilepsies},\n  author       = {Peroni, G. and \\textbf{Vergani, A. A.}  and Bruscagli, C. and Lionti, A. and Brandizzi, F. and Lenge, M. and Guerrini, R. and Grippo, A. and Balestrini, S.},\n  booktitle    = {Proceedings of the 20th European Conference on Clinical Neurophysiology (ECCN)},\n  year         = {2025},\n  address      = {London, UK},\n  month        = {March},\n  organization = {The British Society of Clinical Neurophysiology (BSCN) and the International Federation of Clinical Neurophysiology (IFCN)},\n  url          = {https://www.eccn2025-london.com}\n}",
+      "bibtex": "@inproceedings{peroni2025eccn,\n  abstract = {},\n  title = {Transcranial Magnetic Stimulation ({TMS}) measurements in {SCN1A}-related epilepsies},\n  author = {Peroni, G. and \\textbf{Vergani, A. A.} and Bruscagli, C. and Lionti, A. and Brandizzi, F. and Salvestrini, G. and Lenge, M. and Guerrini, R. and Grippo, A. and Balestrini, S.},\n  booktitle = {19th European Congress of Clinical Neurophysiology ({ECCN})},\n  year = {2025},\n  address = {London, UK},\n  month = sep,\n  note = {London, 9--12 September 2025. OP 30, abstract published in Clinical Neurophysiology 185 (2026), 2111350},\n  doi = {10.1016/j.clinph.2025.2111350},\n  url = {https://doi.org/10.1016/j.clinph.2025.2111350}\n}",
       "topics": [
         "neuroscience",
         "neuroengineering",
@@ -1386,38 +1471,6 @@
       "repositories": [],
       "videos": [],
       "cvNumber": 53,
-      "keywords": [
-        "neuroengineering",
-        "brain-stimulation",
-        "neurodevelopment",
-        "epilepsy"
-      ]
-    },
-    {
-      "id": "Peroni2025TMS_SCN1A",
-      "type": "conference",
-      "status": "Conference abstract",
-      "year": 2025,
-      "title": "Transcranial Magnetic Stimulation measurements in SCN1A-related epilepsies",
-      "authors": "G. Peroni, A. A. Vergani, C. Bruscagli, A. Lionti, F. Brandizzi, M. Lenge, G. Salvestrini, A. Mazzoni, A. Grippo, R. Guerrini, S. Balestrini",
-      "venue": "36th International Epilepsy Congress",
-      "doi": "",
-      "url": "",
-      "note": "Presented at the 36th International Epilepsy Congress. Available at: r̆lhttps://lisbonvenues.pt/en/events/ccl-en/36th-international-epilepsy-congress/",
-      "abstract": "",
-      "bibtex": "@inproceedings{Peroni2025TMS_SCN1A,\n  abstract = {},\n  author       = {G. Peroni and \\textbf{A. A. Vergani} and C. Bruscagli and A. Lionti and F. Brandizzi and M. Lenge and G. Salvestrini and A. Mazzoni and A. Grippo and R. Guerrini and S. Balestrini},\n  title        = {Transcranial Magnetic Stimulation measurements in {SCN1A}-related epilepsies},\n  booktitle    = {36th International Epilepsy Congress},\n  year         = {2025},\n  address      = {Lisbon, Portugal},\n  organization = {International League Against Epilepsy (ILAE)},\n  note         = {Presented at the 36th International Epilepsy Congress. Available at: \\url{https://lisbonvenues.pt/en/events/ccl-en/36th-international-epilepsy-congress/}},\n  keywords     = {TMS, EEG, EMG, SCN1A, Dravet Syndrome, GEFS+, cortical excitability, epilepsy biomarkers}\n}",
-      "topics": [
-        "neuroscience",
-        "neuroengineering",
-        "brain-stimulation",
-        "neurodevelopment"
-      ],
-      "abstract_source": "",
-      "abstract_license": "",
-      "abstract_license_url": "",
-      "repositories": [],
-      "videos": [],
-      "cvNumber": 52,
       "keywords": [
         "neuroengineering",
         "brain-stimulation",

@@ -24,14 +24,14 @@
     {
       "id": "neuroengineering",
       "label": "Neuroengineering",
-      "count": 24,
+      "count": 25,
       "family": "concepts",
       "related": []
     },
     {
       "id": "eeg",
       "label": "EEG",
-      "count": 23,
+      "count": 24,
       "family": "methods",
       "related": [
         "fmri",
@@ -108,16 +108,16 @@
       "related": []
     },
     {
-      "id": "erp",
-      "label": "ERP",
+      "id": "brain-stimulation",
+      "label": "Brain Stimulation",
       "count": 9,
       "family": "methods",
       "related": []
     },
     {
-      "id": "brain-stimulation",
-      "label": "Brain Stimulation",
-      "count": 8,
+      "id": "erp",
+      "label": "ERP",
+      "count": 9,
       "family": "methods",
       "related": []
     },
@@ -150,6 +150,13 @@
       "related": []
     },
     {
+      "id": "neurodevelopment",
+      "label": "Neurodevelopment",
+      "count": 7,
+      "family": "pathology",
+      "related": []
+    },
+    {
       "id": "predictive-modelling",
       "label": "Predictive Modelling",
       "count": 7,
@@ -178,13 +185,6 @@
       "related": []
     },
     {
-      "id": "neurodevelopment",
-      "label": "Neurodevelopment",
-      "count": 6,
-      "family": "pathology",
-      "related": []
-    },
-    {
       "id": "spiking-networks",
       "label": "Spiking Networks",
       "count": 6,
@@ -201,7 +201,7 @@
     {
       "id": "epilepsy",
       "label": "Epilepsy",
-      "count": 4,
+      "count": 5,
       "family": "pathology",
       "related": []
     },
@@ -213,16 +213,16 @@
       "related": []
     },
     {
-      "id": "functional-connectivity",
-      "label": "Functional Connectivity",
-      "count": 3,
+      "id": "tms-eeg",
+      "label": "TMS–EEG",
+      "count": 4,
       "family": "methods",
       "related": []
     },
     {
-      "id": "tms-eeg",
-      "label": "TMS–EEG",
-      "count": 3,
+      "id": "functional-connectivity",
+      "label": "Functional Connectivity",
+      "count": 2,
       "family": "methods",
       "related": []
     },

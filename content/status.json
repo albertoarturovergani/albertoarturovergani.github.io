@@ -1,11 +1,21 @@
 {
   "rizzaLocatelli": "Accepted",
   "Vrizzietal2026": "Version 1 · Peer review pending",
-  "Lionti2027AuditoryArtifact": "Planned / verify acceptance",
-  "Peroni2027SCN1A": "Planned / verify acceptance",
+  "Lionti2027AuditoryArtifact": "Draft abstract (acceptance unconfirmed)",
+  "Peroni2027SCN1A": "Draft abstract (acceptance unconfirmed)",
   "DeGrazia2027InSilicoCerebellarTMS": {
     "status": "Submitted abstract",
     "venue": "7th International Brain Stimulation Conference"
   },
-  "Faris2027SIRSCerebellarMicrocircuit": "Submitted abstract"
+  "Faris2027SIRSCerebellarMicrocircuit": "Submitted abstract",
+  "Peroni2026LuccaSCN1A": "Poster presented in Lucca",
+  "Lomi2026GRIN": "Poster presented in Lucca",
+  "Peroni2025TMS_SCN1A": {
+    "status": "Published conference abstract",
+    "venue": "36th International Epilepsy Congress, Lisbon (abstract 1965). Epilepsia 66, Suppl. 4, S567"
+  },
+  "peroni2025eccn": {
+    "status": "Published conference abstract",
+    "venue": "19th European Congress of Clinical Neurophysiology, London (OP 30). Clinical Neurophysiology 185 (2026), 2111350"
+  }
 }

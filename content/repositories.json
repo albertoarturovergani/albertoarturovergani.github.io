@@ -47,10 +47,17 @@
   "vergani2026effective": [
     {
       "url": "https://github.com/albertoarturovergani/windowedDetrend",
-      "label": "GitHub",
+      "label": "windowedDetrend",
       "evidence_url": "https://doi.org/10.1088/1741-2552/ae668e",
       "evidence": "The paper data availability statement explicitly links https://github.com/albertoarturovergani/windowedDetrend as the available code. The repository README Citation and license > Paper section independently gives the exact title Effective correction of extreme capacitive artifacts in TMS-EEG via windowed detrending, Journal of Neural Engineering 23(3), 036009, DOI 10.1088/1741-2552/ae668e. README blob SHA verified: e6488972c2c8878dbedccd80594643446da597da.",
       "verified_on": "2026-11-19"
+    },
+    {
+      "url": "https://github.com/albertoarturovergani/TMSpathPipeline",
+      "label": "TMSpathPipeline",
+      "evidence_url": "https://github.com/albertoarturovergani/TMSpathPipeline/blob/main/README.md#bibtex",
+      "evidence": "The TMSpathPipeline README identifies the Journal of Neural Engineering paper as the source for windowed detrending.",
+      "verified_on": "2026-12-29"
     }
   ],
   "amato2025personalized": [
@@ -87,6 +94,33 @@
       "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11919406/",
       "evidence": "Section 2.7 Statistical analysis of the published article, DOI 10.1016/j.nicl.2025.103760, explicitly links preprocessing and postprocessing scripts to this repository. The bibliography uses that published version.",
       "verified_on": "2026-11-19"
+    }
+  ],
+  "Peroni2025TMS_SCN1A": [
+    {
+      "url": "https://github.com/albertoarturovergani/TMSpathPipeline",
+      "label": "TMSpathPipeline",
+      "evidence_url": "https://github.com/albertoarturovergani/TMSpathPipeline/blob/main/README.md#bibtex",
+      "evidence": "The TMSpathPipeline README cites the Epilepsia abstract on cortical excitability in SCN1A-related epilepsies.",
+      "verified_on": "2026-12-29"
+    }
+  ],
+  "Peroni2026LuccaSCN1A": [
+    {
+      "url": "https://github.com/albertoarturovergani/TMSpathPipeline",
+      "label": "TMSpathPipeline",
+      "evidence_url": "https://github.com/albertoarturovergani/TMSpathPipeline/blob/main/README.md#bibtex",
+      "evidence": "The README lists the Lucca SCN1A poster under conference presentations.",
+      "verified_on": "2026-12-29"
+    }
+  ],
+  "Lomi2026GRIN": [
+    {
+      "url": "https://github.com/albertoarturovergani/TMSpathPipeline",
+      "label": "TMSpathPipeline",
+      "evidence_url": "https://github.com/albertoarturovergani/TMSpathPipeline/blob/main/README.md#bibtex",
+      "evidence": "The README lists the Lucca GRIN poster under conference presentations.",
+      "verified_on": "2026-12-29"
     }
   ]
 }
