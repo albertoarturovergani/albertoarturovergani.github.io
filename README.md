@@ -101,7 +101,7 @@ The original BibTeX was cleaned to **84 unique entries**: 26 journal items, 50 c
 
 ## Research metrics
 
-Keep the dated Google Scholar, Scopus and OpenAlex metrics in `cv.html#scientific-outcomes` and `index.html#scientific-production` in sync with the accepted manuscripts and contribution counts. The website does not display a global last-updated date.
+Keep the contribution totals, citation counts and h-indices in `cv.html#scientific-outcomes` and `index.html#scientific-production` in sync. The homepage lists Google Scholar, OpenAlex and Scopus in that order. The full CV also lists accepted manuscripts and the OpenAlex i10-index. The website does not display a global last-updated date.
 
 ## Downloadable PDF version of the CV
 
