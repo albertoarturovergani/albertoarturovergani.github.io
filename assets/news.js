@@ -75,9 +75,9 @@
     day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'
   }).format(new Date(iso + 'T12:00:00Z'));
 
-  function publicationImage(item) {
+  function newsIllustration(item) {
     const art = item.illustration;
-    if (item.kind !== 'publication' || !art || !['portrait', 'figure'].includes(art.type)) return null;
+    if (!['publication', 'award'].includes(item.kind) || !art || !['portrait', 'figure'].includes(art.type)) return null;
     if (!/^assets\/news\/[\w.-]+\.(?:png|jpg|webp|svg)$/.test(art.image)) return null;
     const source = /^assets\/news\/[\w.-]+\.pdf$/.test(art.source) ? art.source : safeURL(art.source);
     if (!source) return null;
@@ -119,7 +119,7 @@
     const hasYouTube = !!videoID && (videoHost === 'youtube.com' || videoHost === 'youtu.be');
     const institutionalImage = safeURL(item.image_url);
     const hasSimulation = simulation && simulation.dataset.newsId === item.id;
-    const illustration = publicationImage(item);
+    const illustration = newsIllustration(item);
     const hasMedia = hasSimulation || illustration || hasYouTube || item.kind === 'video' || !!institutionalImage;
     const card = make('article', 'news-card' + (hasMedia ? ' news-card--video' : ' news-card--text') + (index === 0 ? ' news-card--latest' : '') + (item.image_variant === 'poster' ? ' news-card--poster' : ''));
     card.setAttribute('aria-roledescription', 'slide');
@@ -235,7 +235,7 @@
   async function loadLatestNews() {
     try {
       const [newsResult, pubsResult] = await Promise.allSettled([
-        fetch('data/news.json?v=20261229-portraits', { cache: 'no-cache' }).then(response => {
+        fetch('data/news.json?v=20261229-dcp25', { cache: 'no-cache' }).then(response => {
           if (!response.ok) throw new Error('News feed HTTP ' + response.status);
           return response.json();
         }),

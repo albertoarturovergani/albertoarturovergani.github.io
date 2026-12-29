@@ -172,6 +172,13 @@
       "url": "https://www.cissc.unipi.it/dcp25/",
       "source": "DCP25 · Dynamics and Complexity Pisa",
       "action": "Explore the conference",
+      "illustration": {
+        "type": "figure",
+        "image": "assets/news/dcp25-best-poster.png",
+        "alt": "Cerebellar Resilience Modulates Deep Nuclei Overdrive and Sensorial Dysmetria Across the Schizophrenia Continuum, the winning poster at DCP25.",
+        "credit": "View the winning poster (PDF)",
+        "source": "assets/news/dcp25-best-poster.pdf"
+      },
       "date_note": "Best Poster Award session held on 11 July 2025, the conference's final day; the prize was subsequently confirmed in correspondence with the organizers and Elsevier."
     }
   ]
