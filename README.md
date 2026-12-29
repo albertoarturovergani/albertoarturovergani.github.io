@@ -6,7 +6,7 @@ This is a lightweight static site hosted by GitHub Pages. It includes the comple
 
 ## Pages
 
-- `index.html` — homepage with research areas, latest news (events, videos and publications), recognition, positions, teaching, **all four education qualifications**, science/art and contact links.
+- `index.html` — homepage with research areas, latest news (events, videos and publications), recognition, positions, teaching and tutoring, brain art, scientific production and contact links.
 - `cv.html` — **full academic CV**, with the same section structure as the research CV: Introduction; Prizes, Proposals and Fellowships; Academic Information (Positions, Collaborations, Visiting periods, Teaching, Tutoring, Commissions, Memberships, Chairing, Event Organization, Journals Engagement, References, Education); Presentations (Talks, Posters, Seminars); Continuous learning (Workshops, Schools, Courses); Extra Information (Programming skills, Third mission, other academic and non-academic activities); Neuroscience Art; Scientific Outcomes.
 - `publications.html` — complete BibTeX-based bibliography, filterable by **topic, publication type and year**, with text search. Topics can overlap.
 - `neural-turing-lab.html` — interactive Neural Turing Patterns SNN laboratory, linked from Brain Art, with **51,200 neurons (160 × 160 E and 160 × 160 I)** and **Sharp / Smooth** display modes. It offers four spiking neuron models (LIF, adaptive LIF, Izhikevich and Hodgkin–Huxley), six presets (**Spots, Labyrinth, Islands, Traveling waves, Spiral waves, Brunel-balanced**), adjustable E→E / E→I / I→E / I→I coupling, local and inhibitory radii, delay, characteristic conduction speed, and a Gaussian central stimulation input. It also includes visualization-only 2D / 3D height-map / rolled-sheet modes, rotatable 3D projection, relief and roll controls, and palette / hue / contrast adjustments; the PNG export reflects the selected view, and JSON records the display settings.
@@ -77,7 +77,7 @@ Original talk abstracts can be linked through `abstract_source_url`. Add an `abs
 ## Update the CV or homepage
 
 - `cv.html` is the detailed HTML curriculum. When the CV changes, edit this file in GitHub or supply a revised source for conversion. The public CV PDF includes the signed bilingual declaration on its last page. The original ZIP, personal photograph, standalone signature image and private drafting files remain outside this repository.
-- `index.html` contains the featured education cards, current position and career summary. Keep this homepage in sync with the detailed CV.
+- `index.html` summarises positions, teaching, tutoring and scientific production. Education is available in the full CV. Keep this homepage in sync with the detailed CV.
 - `assets/style.css` and `assets/main.js` contain styling, menu and filtering. The three `assets/*.webp` files are the author's neuroscience artwork, **not** personal photographs.
 
 ## Deployment
@@ -101,11 +101,11 @@ The original BibTeX was cleaned to **84 unique entries**: 26 journal items, 50 c
 
 ## Research metrics
 
-Google Scholar, Scopus and OpenAlex metrics are entered manually in `cv.html`, and their measurement date appears in the Scientific Outcomes section only. The website does not display a global last-updated date.
+Keep the dated Google Scholar, Scopus and OpenAlex metrics in `cv.html#scientific-outcomes` and `index.html#scientific-production` in sync with the accepted manuscripts and contribution counts. The website does not display a global last-updated date.
 
 ## Downloadable PDF version of the CV
 
-A visitor-facing **Download full CV (PDF)** link is available on `cv.html` and near Education on `index.html`. The linked file is `assets/Alberto_Arturo_Vergani_CV.pdf`, currently a 35-page A4 rendering of the complete CV (29 December 2026). Its numbered citations link to the 88 IEEE-style references, listed in reverse chronological order from [88] to [1]. Conference entries follow the year of the event. Submitted abstracts are labelled as such. Each title opens the matching web record. The accepted PLOS Computational Biology manuscript and its Zenodo preprint share record [84]. It keeps the education, appointments, awards, talks, continuing training, research activities and art sections.
+A visitor-facing **Download full CV (PDF)** link is available on `cv.html` and in the footer of `index.html`. The linked file is `assets/Alberto_Arturo_Vergani_CV.pdf`, currently a 35-page A4 rendering of the complete CV (29 December 2026). Its numbered citations link to the 88 IEEE-style references, listed in reverse chronological order from [88] to [1]. Conference entries follow the year of the event. Submitted abstracts are labelled as such. Each title opens the matching web record. The accepted PLOS Computational Biology manuscript and its Zenodo preprint share record [84]. It keeps the education, appointments, awards, talks, continuing training, research activities and art sections.
 
 **Maintenance:** Updating `cv.html` does not automatically regenerate the PDF. Replace the PDF in `assets/` when the CV changes. You can also ask ChatGPT to regenerate it and update the repository. The PDF requires a separate update after substantive CV edits.
 
@@ -143,8 +143,8 @@ The parser in `scripts/build_data.py` retains the exact BibTeX block for each in
 
 ## November 2026 refinements: discoverability and communication
 
-- The homepage shows Teaching between Positions and Training. Keep the hours in the homepage, full CV and PDF in sync. Include scheduled hours separately and exclude activities without a recorded duration.
-- The Training cards link thesis **titles** directly to the available DOI landing pages. The diploma project has no invented thesis link.
+- The homepage shows Teaching and Tutoring between Positions and Brain Art. Count each student once across thesis and internship records. Keep the hours in the homepage, full CV and PDF in sync. Include scheduled hours separately and exclude activities without a recorded duration.
+- The full CV lists the four qualifications in `cv.html#education`.
 - `Recognition` now lists all seven prizes and five winning proposals from the Full CV, with available links. Fellowships remain in the detailed CV.
 - Publications are searchable by **partial or full title**, with word suggestions derived from real publication titles. The title search sits under the topic filters.
 - `content/topics.json` assigns all BibTeX records coauthored with Alberto Mazzoni to Neuroengineering; the build also enforces this for new references. It includes Parkinson's disease and Autism subject tags, including the Ortone and Fabbrizzi publications.
