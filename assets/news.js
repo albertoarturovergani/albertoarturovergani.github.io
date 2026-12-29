@@ -9,6 +9,38 @@
   const next = document.getElementById('latest-news-next');
   const position = document.getElementById('latest-news-position');
   const dots = document.getElementById('latest-news-dots');
+  // Keep the original player and its position when the reader returns to this slide.
+  const simulation = target.querySelector('.news-simulation[data-news-id]');
+  const replay = simulation?.querySelector('video');
+  let stopReplay = () => replay?.pause();
+  if (replay && 'IntersectionObserver' in window) {
+    let resume = !window.matchMedia('(prefers-reduced-motion: reduce)').matches && !navigator.connection?.saveData;
+    let inView = false;
+    let visible = false;
+    const updatePlayback = () => {
+      const show = inView && !document.hidden && replay.isConnected;
+      if (visible === show) return;
+      visible = show;
+      if (show) {
+        // Native controls remain usable if the browser blocks automatic playback.
+        if (resume) replay.play().catch(() => {});
+      } else {
+        resume = !replay.paused;
+        replay.pause();
+      }
+    };
+    const observer = new IntersectionObserver(([entry]) => {
+      inView = entry.intersectionRatio >= 0.35;
+      updatePlayback();
+    }, { threshold: 0.35 });
+    observer.observe(replay);
+    document.addEventListener('visibilitychange', updatePlayback);
+    stopReplay = () => {
+      inView = false;
+      updatePlayback();
+      replay.pause();
+    };
+  }
   const MIN_DATE = '2025-07-11';
   const CATEGORY = Object.freeze({ video: 'Talk · Video', event: 'Outreach · Event', publication: 'Publication', acceptance: 'Journal article · Accepted', award: 'Recognition · Award', membership: 'Professional · Membership' });
 
@@ -58,12 +90,16 @@
     const videoHost = videoURL ? new URL(videoURL).hostname.replace(/^www\./, '') : '';
     const hasYouTube = !!videoID && (videoHost === 'youtube.com' || videoHost === 'youtu.be');
     const institutionalImage = safeURL(item.image_url);
-    const hasMedia = hasYouTube || item.kind === 'video' || !!institutionalImage;
+    const hasSimulation = simulation && simulation.dataset.newsId === item.id;
+    const hasMedia = hasSimulation || hasYouTube || item.kind === 'video' || !!institutionalImage;
     const card = make('article', 'news-card' + (hasMedia ? ' news-card--video' : ' news-card--text') + (index === 0 ? ' news-card--latest' : '') + (item.image_variant === 'poster' ? ' news-card--poster' : ''));
     card.setAttribute('aria-roledescription', 'slide');
     card.setAttribute('aria-label', 'News ' + (index + 1) + ' of ' + count);
 
-    if (hasYouTube) {
+    if (hasSimulation) {
+      card.classList.add('news-card--simulation');
+      card.append(simulation);
+    } else if (hasYouTube) {
       const preview = linkTo(videoURL, '', 'news-thumbnail');
       preview.setAttribute('aria-label', 'Watch ' + item.title + ' on YouTube (opens in a new tab)');
       const img = make('img');
@@ -184,9 +220,12 @@
         .sort((a, b) => b.date.localeCompare(a.date));
       if (!entries.length) throw new Error('No verified news items');
 
-      let active = 0;
+      let active = -1;
       const show = nextIndex => {
-        active = Math.max(0, Math.min(nextIndex, entries.length - 1));
+        const index = Math.max(0, Math.min(nextIndex, entries.length - 1));
+        if (index === active) return;
+        if (replay?.isConnected && entries[index].id !== simulation.dataset.newsId) stopReplay();
+        active = index;
         target.replaceChildren(cardFor(entries[active], active, entries.length));
         if (position) position.textContent = (active + 1) + ' / ' + entries.length;
         if (controls) controls.hidden = entries.length < 2;
@@ -213,13 +252,15 @@
       previous?.addEventListener('click', () => show(active - 1));
       next?.addEventListener('click', () => show(active + 1));
       carousel?.addEventListener('keydown', event => {
-        if (event.altKey || event.ctrlKey || event.metaKey || event.target.closest('a, button, input, textarea, select')) return;
+        if (event.altKey || event.ctrlKey || event.metaKey || event.target.closest('a, button, input, textarea, select, video')) return;
         if (event.key === 'ArrowLeft') { event.preventDefault(); show(active - 1); }
         if (event.key === 'ArrowRight') { event.preventDefault(); show(active + 1); }
       });
       // Touch gesture is optional: vertical scrolling remains unaffected on mobile.
       let touchStart = null;
       target.addEventListener('touchstart', event => {
+        // Seeking in the video should never advance the news carousel.
+        if (event.target.closest('video')) { touchStart = null; return; }
         const touch = event.touches[0];
         if (touch) touchStart = { x: touch.clientX, y: touch.clientY };
       }, { passive: true });
