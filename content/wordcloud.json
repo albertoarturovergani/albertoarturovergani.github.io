@@ -208,7 +208,7 @@
     {
       "id": "brain-resilience",
       "label": "Brain Resilience",
-      "topics": [],
+      "topics": ["brain-and-cognitive-resilience"],
       "pattern": "resilien|compensat",
       "family": "pathology"
     },

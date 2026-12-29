@@ -3,6 +3,22 @@
   "note": "Curated research, outreach, publications, awards and professional milestones, newest first, dating back to the DCP25 Best Poster Award on 11 July 2025. Videos show verified YouTube thumbnails; ERN 2026 uses the official corrected poster and PDF; publications are resolved by bibliography ID. Award dates use the event or publication date, as documented.",
   "items": [
     {
+      "id": "plos-comp-biol-acceptance-2026",
+      "kind": "acceptance",
+      "date": "2026-12-25",
+      "title": "Cerebellar Degeneration Induces Timeliness Disruption, Paradoxical Information Flow and Network Overdrive in a Digital Model of Schizophrenia",
+      "description": "PLOS Computational Biology has accepted our study of how cerebellar degeneration affects the timing and flow of information in a computational model of schizophrenia.",
+      "url": "https://albertoarturovergani.github.io/publications.html?refs=vergani_2026_SZ1",
+      "source": "PLOS Computational Biology",
+      "action": "View article details",
+      "links": [
+        {
+          "label": "Read the Zenodo preprint",
+          "url": "https://doi.org/10.5281/zenodo.18813588"
+        }
+      ]
+    },
+    {
       "id": "tedxpavia-official-video-2026",
       "kind": "video",
       "date": "2026-11-20",

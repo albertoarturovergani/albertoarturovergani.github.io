@@ -18,7 +18,7 @@ The CV page includes original content, thesis details and activities from the fu
 
 ## Homepage latest news and TEDx video links
 
-The homepage `Latest news` section combines **publications, outreach events, and videos** in a dated editorial feed. Edit `data/news.json` to add or update verified news items. `assets/news.js` renders the four most recent eligible items; `assets/news.css` styles responsive cards. Publication items refer to a verified BibTeX entry using `publication_id` and are resolved against the generated `data/publications.json`, so title, venue and DOI are kept in sync.
+The homepage `Latest news` section combines **publications, outreach events, and videos** in a dated editorial feed. Edit `data/news.json` to add or update verified news items. `assets/news.js` displays one eligible item at a time, newest first. The acceptance date is used for manuscript acceptances. `assets/news.css` styles responsive cards. Publication items refer to a verified BibTeX entry using `publication_id` and are resolved against the generated `data/publications.json`, so title, venue and DOI are kept in sync.
 
 For YouTube videos, set `kind: "video"`, the full video URL and a confirmed 11-character `youtube_id`; the card displays the YouTube thumbnail (without embedding an autoplaying video). When an interview has only a verified social-media short link, omit `youtube_id`; the site deliberately displays a distinct editorial cover instead of inventing a thumbnail. The video opens on click. Use the **date of video release or sharing** rather than the original event date; use publisher dates for articles, and event dates for events.
 
@@ -97,7 +97,7 @@ Google Scholar and Scopus metrics are entered manually in `cv.html`, and their m
 
 ## Downloadable PDF version of the CV
 
-A visitor-facing **Download full CV (PDF)** link is available on `cv.html` and near Education on `index.html`. The linked file is `assets/Alberto_Arturo_Vergani_CV.pdf`, currently a 34-page A4 rendering of the complete CV (29 December 2026, including 88 bibliography entries with conference drafts explicitly identified). It keeps the education, appointments, awards, talks, continuing training, research activities and art sections.
+A visitor-facing **Download full CV (PDF)** link is available on `cv.html` and near Education on `index.html`. The linked file is `assets/Alberto_Arturo_Vergani_CV.pdf`, currently a 35-page A4 rendering of the complete CV (29 December 2026). Its numbered citations link to the 88 IEEE-style references, whose titles open matching web records. The accepted PLOS Computational Biology manuscript and its Zenodo preprint share record [71]. Conference drafts are explicitly identified. It keeps the education, appointments, awards, talks, continuing training, research activities and art sections.
 
 **Maintenance:** Updating `cv.html` does not automatically regenerate the PDF. Replace the PDF in `assets/` when the CV changes. You can also ask ChatGPT to regenerate it and update the repository. The PDF requires a separate update after substantive CV edits.
 

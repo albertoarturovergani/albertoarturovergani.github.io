@@ -26,6 +26,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
+      "cvNumber": 84,
       "keywords": [
         "computational-models",
         "cerebellum",
@@ -193,6 +194,49 @@
       ]
     },
     {
+      "id": "vergani_2026_SZ1",
+      "type": "journal",
+      "status": "Accepted",
+      "year": 2026,
+      "title": "Cerebellar Degeneration Induces Timeliness Disruption, Paradoxical Information Flow and Network Overdrive in a Digital Model of Schizophrenia",
+      "authors": "Alberto Arturo Vergani, Pawan Faris, Marialaura De Grazia, Paolo Fusar-Poli, Claudia Casellato, Egidio D'Angelo",
+      "venue": "PLOS Computational Biology",
+      "doi": "10.1371/journal.pcbi.1015051",
+      "url": "https://doi.org/10.1371/journal.pcbi.1015051",
+      "note": "Accepted for publication on 25 December 2026",
+      "abstract": "",
+      "bibtex": "@article{vergani_2026_SZ1,\n  abstract = {},\n  author = {\\textbf{Vergani, Alberto Arturo} and Faris, Pawan and De Grazia, Marialaura and Fusar-Poli, Paolo and Casellato, Claudia and D'Angelo, Egidio},\n  title = {{Cerebellar Degeneration Induces Timeliness Disruption, Paradoxical Information Flow and Network Overdrive in a Digital Model of Schizophrenia}},\n  journal = {PLOS Computational Biology},\n  year = {2026},\n  note = {Accepted for publication on 25 December 2026},\n  doi = {10.1371/journal.pcbi.1015051},\n  url = {https://doi.org/10.1371/journal.pcbi.1015051},\n  preprint_url = {https://doi.org/10.5281/zenodo.18813588}\n}",
+      "topics": [
+        "neuroscience",
+        "computer-science",
+        "brain-modelling",
+        "cerebellum",
+        "schizophrenia",
+        "brain-and-cognitive-resilience"
+      ],
+      "preprint_url": "https://doi.org/10.5281/zenodo.18813588",
+      "abstract_source": "",
+      "abstract_license": "",
+      "abstract_license_url": "",
+      "repositories": [
+        {
+          "url": "https://github.com/albertoarturovergani/SZcerebellumModel",
+          "label": "GitHub"
+        }
+      ],
+      "videos": [],
+      "cvNumber": 71,
+      "keywords": [
+        "computational-models",
+        "cerebellum",
+        "schizophrenia",
+        "atrophy",
+        "brain-resilience",
+        "spiking-networks",
+        "neural-networks"
+      ]
+    },
+    {
       "id": "vergani2026lombroso",
       "type": "journal",
       "status": "Journal article",
@@ -244,6 +288,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
+      "cvNumber": 85,
       "keywords": [
         "neuroengineering",
         "predictive-modelling",
@@ -402,6 +447,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
+      "cvNumber": 86,
       "keywords": [
         "history-of-neuroscience"
       ]
@@ -462,47 +508,6 @@
         "cerebellum",
         "schizophrenia",
         "predictive-modelling"
-      ]
-    },
-    {
-      "id": "vergani_2026_SZ1",
-      "type": "preprint",
-      "status": "Preprint / working paper",
-      "year": 2026,
-      "title": "Cerebellar Degeneration Induces Timeliness Disruption, Paradoxical Information Flow and Network Overdrive in a Digital Model of Schizophrenia",
-      "authors": "Alberto Arturo Vergani, Pawan Faris, Marialaura De Grazia, Paolo Fusar-Poli, Claudia Casellato, Egidio D'Angelo",
-      "venue": "Zenodo",
-      "doi": "10.5281/zenodo.18813588",
-      "url": "https://doi.org/10.5281/zenodo.18813588",
-      "note": "",
-      "abstract": "",
-      "bibtex": "@misc{vergani_2026_SZ1,\n  abstract = {},\n  author       = {\\textbf{Vergani, Alberto Arturo} and\n                  Faris, Pawan and\n                  De Grazia, Marialaura and\n                  Fusar-Poli, Paolo and\n                  Casellato, Claudia and\n                  D'Angelo, Egidio},\n  title        = {Cerebellar Degeneration Induces Timeliness\n                   Disruption, Paradoxical Information Flow and\n                   Network Overdrive in a Digital Model of\n                   Schizophrenia\n                  },\n  month={24},\n  year         = 2026,\n  publisher    = {Zenodo},\n  version      = {Version 1.0},\n  doi          = {10.5281/zenodo.18813588},\n  url          = {https://doi.org/10.5281/zenodo.18813588},\n}",
-      "topics": [
-        "neuroscience",
-        "computer-science",
-        "brain-modelling",
-        "cerebellum",
-        "schizophrenia",
-        "brain-and-cognitive-resilience"
-      ],
-      "abstract_source": "",
-      "abstract_license": "",
-      "abstract_license_url": "",
-      "repositories": [
-        {
-          "url": "https://github.com/albertoarturovergani/SZcerebellumModel",
-          "label": "GitHub"
-        }
-      ],
-      "videos": [],
-      "cvNumber": 71,
-      "keywords": [
-        "computational-models",
-        "cerebellum",
-        "schizophrenia",
-        "atrophy",
-        "spiking-networks",
-        "neural-networks"
       ]
     },
     {
@@ -2494,6 +2499,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
+      "cvNumber": 87,
       "keywords": [
         "machine-learning",
         "neuroimaging",

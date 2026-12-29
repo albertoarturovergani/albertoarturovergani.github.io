@@ -52,6 +52,8 @@ function discoveryLinks(publication, links) {
     link.title = 'Search this work in ' + name;
     group.append(link);
   }
+  const preprint = safeExternalUrl(publication.preprint_url);
+  if (preprint) group.append(makeLink(preprint, 'Zenodo preprint', 'bib-identifier-link'));
   return group;
 }
 
@@ -504,7 +506,7 @@ function renderBibliography(items) {
 async function initializePublications() {
   if (!document.getElementById('featured-publications') && !document.getElementById('publication-list')) return;
   try {
-    const response = await fetch('data/publications.json?v=20261220-87', { cache: 'no-cache' });
+    const response = await fetch('data/publications.json?v=20261229-cv', { cache: 'no-cache' });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     if (!Array.isArray(data.items)) throw new Error('Invalid publication data');

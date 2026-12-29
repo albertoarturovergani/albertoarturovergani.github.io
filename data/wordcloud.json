@@ -143,6 +143,13 @@
       "related": []
     },
     {
+      "id": "brain-resilience",
+      "label": "Brain Resilience",
+      "count": 7,
+      "family": "pathology",
+      "related": []
+    },
+    {
       "id": "dopamine",
       "label": "Dopamine",
       "count": 7,
@@ -166,13 +173,6 @@
     {
       "id": "atrophy",
       "label": "Atrophy",
-      "count": 6,
-      "family": "pathology",
-      "related": []
-    },
-    {
-      "id": "brain-resilience",
-      "label": "Brain Resilience",
       "count": 6,
       "family": "pathology",
       "related": []

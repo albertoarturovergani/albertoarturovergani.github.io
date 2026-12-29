@@ -311,6 +311,9 @@ def normalize(entry: dict[str, str], overrides: dict, topic_overrides: dict) -> 
         'bibtex': entry['__bibtex'],
         'topics': assigned_topics(entry, topic_overrides),
     }
+    preprint = safe_link(entry.get('preprint_url', ''))
+    if preprint:
+        item['preprint_url'] = preprint
     return item
 
 

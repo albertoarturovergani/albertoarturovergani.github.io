@@ -10,7 +10,7 @@
   const position = document.getElementById('latest-news-position');
   const dots = document.getElementById('latest-news-dots');
   const MIN_DATE = '2025-07-11';
-  const CATEGORY = Object.freeze({ video: 'Talk · Video', event: 'Outreach · Event', publication: 'Publication', award: 'Recognition · Award', membership: 'Professional · Membership' });
+  const CATEGORY = Object.freeze({ video: 'Talk · Video', event: 'Outreach · Event', publication: 'Publication', acceptance: 'Journal article · Accepted', award: 'Recognition · Award', membership: 'Professional · Membership' });
 
   const make = (tag, className, text) => {
     const el = document.createElement(tag);
@@ -167,7 +167,7 @@
   async function loadLatestNews() {
     try {
       const [newsResult, pubsResult] = await Promise.allSettled([
-        fetch('data/news.json', { cache: 'no-cache' }).then(response => {
+        fetch('data/news.json?v=20261229-cv', { cache: 'no-cache' }).then(response => {
           if (!response.ok) throw new Error('News feed HTTP ' + response.status);
           return response.json();
         }),
@@ -237,7 +237,7 @@
       show(0);
     } catch (error) {
       console.error('Latest news could not be loaded:', error);
-      // The newest TEDx item remains available as a static fallback.
+      // The latest acceptance remains available as a static fallback.
       target.querySelector('.loading-message')?.remove();
     }
   }
