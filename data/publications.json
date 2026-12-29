@@ -26,7 +26,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 84,
+      "cvNumber": 88,
       "keywords": [
         "computational-models",
         "cerebellum",
@@ -58,7 +58,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 54,
+      "cvNumber": 85,
       "keywords": [
         "eeg",
         "visual-attention",
@@ -93,7 +93,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 73,
+      "cvNumber": 87,
       "keywords": [
         "computational-models",
         "cerebellum",
@@ -125,7 +125,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 55,
+      "cvNumber": 86,
       "keywords": [
         "neuroengineering",
         "brain-stimulation",
@@ -158,7 +158,7 @@
       "abstract_license_url": "https://creativecommons.org/licenses/by/4.0/",
       "repositories": [],
       "videos": [],
-      "cvNumber": 43,
+      "cvNumber": 77,
       "keywords": [
         "computational-models",
         "neural-dynamics",
@@ -188,7 +188,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 78,
+      "cvNumber": 68,
       "keywords": [
         "history-of-neuroscience"
       ]
@@ -225,7 +225,7 @@
         }
       ],
       "videos": [],
-      "cvNumber": 71,
+      "cvNumber": 84,
       "keywords": [
         "computational-models",
         "cerebellum",
@@ -258,7 +258,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 79,
+      "cvNumber": 74,
       "keywords": [
         "history-of-neuroscience"
       ]
@@ -288,7 +288,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 85,
+      "cvNumber": 82,
       "keywords": [
         "neuroengineering",
         "predictive-modelling",
@@ -319,7 +319,7 @@
       "abstract_license_url": "https://iris.santannapisa.it/retrieve/62e71955-5657-4028-928f-ae00a3cc1fbd/A%20D%20Transl%20Res%20%20%20Clin%20Interv%20-%202026%20-%20Amato%20-%20EEG%20recordings%20during%20visuo%E2%80%90attentive%20task%20reduce%20sex%20bias%20in%20Alzheimer%20s.pdf",
       "repositories": [],
       "videos": [],
-      "cvNumber": 33,
+      "cvNumber": 71,
       "keywords": [
         "cognitive-decline",
         "eeg",
@@ -362,7 +362,7 @@
         }
       ],
       "videos": [],
-      "cvNumber": 56,
+      "cvNumber": 73,
       "keywords": [
         "eeg",
         "neuroengineering",
@@ -393,7 +393,7 @@
       "abstract_license_url": "https://creativecommons.org/licenses/by/4.0/",
       "repositories": [],
       "videos": [],
-      "cvNumber": 80,
+      "cvNumber": 75,
       "keywords": [
         "machine-learning"
       ]
@@ -401,16 +401,16 @@
     {
       "id": "rizzaLocatelli",
       "type": "journal",
-      "status": "Accepted",
+      "status": "Journal article",
       "year": 2026,
       "title": "Piera Locatelli (1900–1975)",
       "authors": "M. F. Rizza, F. Piseri, A. A. Vergani",
       "venue": "Journal of Neurology",
-      "doi": "",
-      "url": "",
+      "doi": "10.1007/s00415-026-14049-9",
+      "url": "https://doi.org/10.1007/s00415-026-14049-9",
       "note": "",
       "abstract": "",
-      "bibtex": "@article{rizzaLocatelli,\n  abstract = {},\n  author  = {Rizza, M. F. and Piseri, F. and \\textbf{Vergani, A. A.}},\n  title   = {Piera Locatelli (1900--1975)},\n  journal = {Journal of Neurology},\n  year    = {2026},\n  doi     = {accepted}\n}",
+      "bibtex": "@article{rizzaLocatelli,\n  abstract = {},\n  author  = {Rizza, M. F. and Piseri, F. and \\textbf{Vergani, A. A.}},\n  title   = {Piera Locatelli (1900--1975)},\n  journal = {Journal of Neurology},\n  year    = {2026},\n  month   = aug,\n  day     = {7},\n  volume  = {273},\n  number  = {9},\n  pages   = {520},\n  doi     = {10.1007/s00415-026-14049-9},\n  url     = {https://doi.org/10.1007/s00415-026-14049-9}\n}",
       "topics": [
         "history",
         "neuroscience"
@@ -420,7 +420,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 82,
+      "cvNumber": 79,
       "keywords": [
         "history-of-neuroscience"
       ]
@@ -447,7 +447,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 86,
+      "cvNumber": 83,
       "keywords": [
         "history-of-neuroscience"
       ]
@@ -474,7 +474,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 31,
+      "cvNumber": 67,
       "keywords": [
         "cognitive-decline",
         "alzheimer-disease"
@@ -503,7 +503,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 51,
+      "cvNumber": 69,
       "keywords": [
         "cerebellum",
         "schizophrenia",
@@ -536,7 +536,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 44,
+      "cvNumber": 78,
       "keywords": [
         "eeg",
         "neuroengineering",
@@ -575,7 +575,7 @@
         }
       ],
       "videos": [],
-      "cvNumber": 83,
+      "cvNumber": 80,
       "keywords": [
         "eeg",
         "neural-dynamics",
@@ -612,7 +612,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 72,
+      "cvNumber": 76,
       "keywords": [
         "computational-models",
         "cerebellum",
@@ -685,7 +685,7 @@
         }
       ],
       "videos": [],
-      "cvNumber": 88,
+      "cvNumber": 81,
       "keywords": [
         "eeg",
         "neuroengineering",
@@ -718,7 +718,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 30,
+      "cvNumber": 72,
       "keywords": [
         "cognitive-decline",
         "neuroengineering"
@@ -746,7 +746,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 75,
+      "cvNumber": 46,
       "keywords": [
         "history-of-neuroscience"
       ]
@@ -780,7 +780,7 @@
         }
       ],
       "videos": [],
-      "cvNumber": 39,
+      "cvNumber": 49,
       "keywords": [
         "computational-models",
         "cognitive-decline",
@@ -818,7 +818,7 @@
         }
       ],
       "videos": [],
-      "cvNumber": 16,
+      "cvNumber": 47,
       "keywords": [
         "cognitive-decline",
         "eeg",
@@ -851,7 +851,7 @@
       "abstract_license_url": "https://creativecommons.org/licenses/by/4.0/",
       "repositories": [],
       "videos": [],
-      "cvNumber": 42,
+      "cvNumber": 44,
       "keywords": [
         "eeg",
         "neural-dynamics"
@@ -879,7 +879,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 77,
+      "cvNumber": 65,
       "keywords": [
         "history-of-neuroscience"
       ]
@@ -913,7 +913,7 @@
         }
       ],
       "videos": [],
-      "cvNumber": 38,
+      "cvNumber": 48,
       "keywords": [
         "computational-models",
         "cognitive-decline",
@@ -945,7 +945,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 81,
+      "cvNumber": 62,
       "keywords": [
         "neuroengineering",
         "history-of-neuroscience"
@@ -975,7 +975,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 45,
+      "cvNumber": 51,
       "keywords": [
         "computational-models",
         "cerebellum"
@@ -1010,7 +1010,7 @@
         }
       ],
       "videos": [],
-      "cvNumber": 52,
+      "cvNumber": 55,
       "keywords": [
         "neuroengineering",
         "brain-stimulation",
@@ -1041,7 +1041,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 46,
+      "cvNumber": 60,
       "keywords": [
         "cerebellum",
         "schizophrenia"
@@ -1072,7 +1072,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 68,
+      "cvNumber": 66,
       "keywords": [
         "computational-models",
         "cerebellum",
@@ -1104,7 +1104,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 50,
+      "cvNumber": 64,
       "keywords": [
         "cerebellum",
         "schizophrenia",
@@ -1136,7 +1136,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 49,
+      "cvNumber": 63,
       "keywords": [
         "cerebellum",
         "schizophrenia",
@@ -1178,7 +1178,7 @@
           "note": "Video recording of the talk corresponding to this DCP25 conference contribution. Link supplied by the CISSC event organizers in November 2026."
         }
       ],
-      "cvNumber": 66,
+      "cvNumber": 53,
       "keywords": [
         "computational-models",
         "cerebellum",
@@ -1212,7 +1212,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 67,
+      "cvNumber": 54,
       "keywords": [
         "computational-models",
         "cerebellum",
@@ -1245,7 +1245,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 37,
+      "cvNumber": 50,
       "keywords": [
         "computational-models",
         "cognitive-decline",
@@ -1280,7 +1280,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 47,
+      "cvNumber": 58,
       "keywords": [
         "eeg",
         "cerebellum",
@@ -1314,7 +1314,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 63,
+      "cvNumber": 45,
       "keywords": [
         "computational-models",
         "cerebellum",
@@ -1346,7 +1346,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 48,
+      "cvNumber": 61,
       "keywords": [
         "cerebellum",
         "schizophrenia",
@@ -1378,7 +1378,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 65,
+      "cvNumber": 56,
       "keywords": [
         "computational-models",
         "cerebellum",
@@ -1411,7 +1411,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 64,
+      "cvNumber": 52,
       "keywords": [
         "computational-models",
         "cerebellum",
@@ -1444,7 +1444,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 69,
+      "cvNumber": 59,
       "keywords": [
         "computational-models",
         "cerebellum",
@@ -1475,7 +1475,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 53,
+      "cvNumber": 57,
       "keywords": [
         "neuroengineering",
         "brain-stimulation",
@@ -1506,7 +1506,7 @@
       "abstract_license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "repositories": [],
       "videos": [],
-      "cvNumber": 41,
+      "cvNumber": 42,
       "keywords": [
         "dopamine",
         "parkinson-disease"
@@ -1535,7 +1535,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 74,
+      "cvNumber": 39,
       "keywords": [
         "eeg",
         "history-of-neuroscience"
@@ -1564,7 +1564,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 76,
+      "cvNumber": 41,
       "keywords": [
         "computational-models",
         "history-of-neuroscience"
@@ -1595,7 +1595,7 @@
       "abstract_license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "repositories": [],
       "videos": [],
-      "cvNumber": 36,
+      "cvNumber": 35,
       "keywords": [
         "computational-models",
         "cognitive-decline",
@@ -1628,7 +1628,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 27,
+      "cvNumber": 36,
       "keywords": [
         "cognitive-decline",
         "eeg",
@@ -1662,7 +1662,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 35,
+      "cvNumber": 37,
       "keywords": [
         "cognitive-decline",
         "eeg",
@@ -1694,7 +1694,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 26,
+      "cvNumber": 40,
       "keywords": [
         "cognitive-decline",
         "neuroengineering"
@@ -1724,7 +1724,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 25,
+      "cvNumber": 38,
       "keywords": [
         "cognitive-decline",
         "eeg",
@@ -1758,7 +1758,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 62,
+      "cvNumber": 43,
       "keywords": [
         "computational-models",
         "cerebellum",
@@ -1790,7 +1790,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 29,
+      "cvNumber": 34,
       "keywords": [
         "cognitive-decline",
         "machine-learning",
@@ -1828,7 +1828,7 @@
         }
       ],
       "videos": [],
-      "cvNumber": 32,
+      "cvNumber": 26,
       "keywords": [
         "cognitive-decline",
         "eeg",
@@ -1862,7 +1862,7 @@
       "abstract_license_url": "https://creativecommons.org/licenses/by/4.0/",
       "repositories": [],
       "videos": [],
-      "cvNumber": 40,
+      "cvNumber": 27,
       "keywords": [
         "computational-models",
         "neuroengineering",
@@ -1897,7 +1897,7 @@
       "abstract_license_url": "https://creativecommons.org/licenses/by/4.0/",
       "repositories": [],
       "videos": [],
-      "cvNumber": 28,
+      "cvNumber": 29,
       "keywords": [
         "cognitive-decline",
         "machine-learning",
@@ -1929,7 +1929,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 20,
+      "cvNumber": 31,
       "keywords": [
         "cognitive-decline",
         "eeg",
@@ -1960,7 +1960,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 23,
+      "cvNumber": 32,
       "keywords": [
         "cognitive-decline",
         "eeg",
@@ -1991,7 +1991,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 24,
+      "cvNumber": 33,
       "keywords": [
         "cognitive-decline",
         "eeg",
@@ -2022,7 +2022,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 22,
+      "cvNumber": 28,
       "keywords": [
         "cognitive-decline",
         "eeg",
@@ -2052,7 +2052,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 21,
+      "cvNumber": 30,
       "keywords": [
         "cognitive-decline",
         "eeg",
@@ -2082,7 +2082,7 @@
       "abstract_license_url": "https://creativecommons.org/licenses/by/4.0/",
       "repositories": [],
       "videos": [],
-      "cvNumber": 10,
+      "cvNumber": 25,
       "keywords": [
         "machine-learning",
         "clustering",
@@ -2112,7 +2112,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 19,
+      "cvNumber": 24,
       "keywords": [
         "cognitive-decline",
         "eeg",
@@ -2142,7 +2142,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 18,
+      "cvNumber": 23,
       "keywords": [
         "cognitive-decline",
         "eeg",
@@ -2177,7 +2177,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 34,
+      "cvNumber": 22,
       "keywords": [
         "computational-models",
         "cognitive-decline",
@@ -2211,7 +2211,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 17,
+      "cvNumber": 21,
       "keywords": [
         "cognitive-decline",
         "eeg",
@@ -2242,7 +2242,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 59,
+      "cvNumber": 19,
       "keywords": [
         "computational-models",
         "visual-attention",
@@ -2273,7 +2273,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 58,
+      "cvNumber": 20,
       "keywords": [
         "computational-models",
         "visual-attention",
@@ -2306,7 +2306,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 60,
+      "cvNumber": 18,
       "keywords": [
         "computational-models",
         "spiking-networks",
@@ -2340,7 +2340,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 7,
+      "cvNumber": 17,
       "keywords": [
         "visual-attention",
         "machine-learning",
@@ -2373,7 +2373,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 57,
+      "cvNumber": 16,
       "keywords": [
         "computational-models",
         "spiking-networks",
@@ -2404,7 +2404,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 61,
+      "cvNumber": 15,
       "keywords": [
         "computational-models",
         "spiking-networks"
@@ -2433,7 +2433,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 9,
+      "cvNumber": 14,
       "keywords": [
         "neuroimaging",
         "fmri",
@@ -2465,7 +2465,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 14,
+      "cvNumber": 12,
       "keywords": [
         "machine-learning",
         "clustering",
@@ -2499,7 +2499,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 87,
+      "cvNumber": 13,
       "keywords": [
         "machine-learning",
         "neuroimaging",
@@ -2545,7 +2545,7 @@
           "note": "Related methodological presentation recorded in 2016. It discusses activation-weighted vectors, but is not the recorded presentation of the 2018 journal article."
         }
       ],
-      "cvNumber": 13,
+      "cvNumber": 10,
       "keywords": [
         "visual-attention",
         "machine-learning",
@@ -2584,7 +2584,7 @@
         }
       ],
       "videos": [],
-      "cvNumber": 8,
+      "cvNumber": 9,
       "keywords": [
         "machine-learning",
         "clustering",
@@ -2618,7 +2618,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 6,
+      "cvNumber": 8,
       "keywords": [
         "machine-learning",
         "neuroimaging",
@@ -2655,7 +2655,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 5,
+      "cvNumber": 7,
       "keywords": [
         "visual-attention",
         "machine-learning",
@@ -2736,7 +2736,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 12,
+      "cvNumber": 5,
       "keywords": [
         "machine-learning",
         "clustering",
@@ -2770,7 +2770,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 4,
+      "cvNumber": 6,
       "keywords": [
         "machine-learning",
         "neuroimaging",
@@ -2811,7 +2811,7 @@
         }
       ],
       "videos": [],
-      "cvNumber": 3,
+      "cvNumber": 4,
       "keywords": [
         "machine-learning",
         "neuroimaging"
@@ -2858,7 +2858,7 @@
           "note": "A related HBP School presentation about activation-weighted vectors, not a recording of the INCF Neuroinformatics Conference abstract."
         }
       ],
-      "cvNumber": 2,
+      "cvNumber": 3,
       "keywords": [
         "machine-learning",
         "neuroimaging"
@@ -2886,7 +2886,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 1,
+      "cvNumber": 2,
       "keywords": []
     },
     {
@@ -2911,7 +2911,7 @@
       "abstract_license_url": "",
       "repositories": [],
       "videos": [],
-      "cvNumber": 15,
+      "cvNumber": 1,
       "keywords": [
         "cognitive-decline"
       ]

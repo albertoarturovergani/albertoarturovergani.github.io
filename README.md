@@ -97,7 +97,7 @@ Google Scholar and Scopus metrics are entered manually in `cv.html`, and their m
 
 ## Downloadable PDF version of the CV
 
-A visitor-facing **Download full CV (PDF)** link is available on `cv.html` and near Education on `index.html`. The linked file is `assets/Alberto_Arturo_Vergani_CV.pdf`, currently a 35-page A4 rendering of the complete CV (29 December 2026). Its numbered citations link to the 88 IEEE-style references, whose titles open matching web records. The accepted PLOS Computational Biology manuscript and its Zenodo preprint share record [71]. Conference drafts are explicitly identified. It keeps the education, appointments, awards, talks, continuing training, research activities and art sections.
+A visitor-facing **Download full CV (PDF)** link is available on `cv.html` and near Education on `index.html`. The linked file is `assets/Alberto_Arturo_Vergani_CV.pdf`, currently a 34-page A4 rendering of the complete CV (29 December 2026). Its numbered citations link to the 88 IEEE-style references, listed in reverse chronological order from [88] to [1]. Conference entries follow the year of the event, including explicitly marked drafts and submissions. Each title opens the matching web record. The accepted PLOS Computational Biology manuscript and its Zenodo preprint share record [84]. Conference drafts are explicitly identified. It keeps the education, appointments, awards, talks, continuing training, research activities and art sections.
 
 **Maintenance:** Updating `cv.html` does not automatically regenerate the PDF. Replace the PDF in `assets/` when the CV changes. You can also ask ChatGPT to regenerate it and update the repository. The PDF requires a separate update after substantive CV edits.
 

@@ -351,6 +351,7 @@ function renderBibliography(items) {
         makeEl('span', 'bib-year-count', publications.length + (publications.length === 1 ? ' record' : ' records')));
       group.append(summary);
       const list = makeEl('div', 'bib-year-items');
+      publications.sort((a, b) => (b.cvNumber || 0) - (a.cvNumber || 0));
       publications.forEach(p => {
         const article = makeEl('article', 'bib-item');
         article.id = `pub-${p.id.replace(/[^a-zA-Z0-9_-]/g, '-')}`;
@@ -506,7 +507,7 @@ function renderBibliography(items) {
 async function initializePublications() {
   if (!document.getElementById('featured-publications') && !document.getElementById('publication-list')) return;
   try {
-    const response = await fetch('data/publications.json?v=20261229-cv', { cache: 'no-cache' });
+    const response = await fetch('data/publications.json?v=cv-order-20261229', { cache: 'no-cache' });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     if (!Array.isArray(data.items)) throw new Error('Invalid publication data');
