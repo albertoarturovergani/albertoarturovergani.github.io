@@ -143,3 +143,24 @@
 @media(max-width:540px){
   .news-simulation figcaption{padding:13px 18px 16px}
 }
+
+/* Preserve the entire archival photograph or scientific plate, including its axes. */
+.news-card--portrait{grid-template-columns:36% minmax(0,1fr)}
+.news-illustration{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;background:#111b17;color:#c5d8ca;padding:18px 20px 14px}
+.news-illustration img{width:100%;height:330px;object-fit:contain}
+.news-illustration-credit{max-width:38ch;text-align:center;margin-top:12px;font-size:12px;line-height:1.45}
+.news-illustration:hover .news-illustration-credit{text-decoration:underline;text-underline-offset:3px}
+.news-illustration:hover{color:#ddffe8}
+.news-illustration--figure{background:#fff;color:#16573b;padding:15px}
+.news-illustration--figure:hover{color:#113722}
+.news-illustration--figure img{height:clamp(340px,34vw,440px)}
+.news-illustration--figure .news-illustration-credit{font-size:13px;font-weight:750}
+@media(max-width:900px){
+  .news-card--portrait{grid-template-columns:minmax(0,1fr)}
+  .news-illustration--portrait img{height:280px}
+  .news-illustration--figure img{height:auto;max-height:405px}
+}
+@media(max-width:540px){
+  .news-illustration--portrait img{height:240px}
+  .news-illustration--figure{padding:10px}
+}

@@ -75,6 +75,26 @@
     day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'
   }).format(new Date(iso + 'T12:00:00Z'));
 
+  function publicationImage(item) {
+    const art = item.illustration;
+    if (item.kind !== 'publication' || !art || !['portrait', 'figure'].includes(art.type)) return null;
+    if (!/^assets\/news\/[\w.-]+\.(?:png|jpg|webp|svg)$/.test(art.image)) return null;
+    const source = /^assets\/news\/[\w.-]+\.pdf$/.test(art.source) ? art.source : safeURL(art.source);
+    if (!source) return null;
+    const preview = linkTo(source, '', 'news-illustration news-illustration--' + art.type);
+    const image = make('img');
+    image.alt = art.alt || item.title;
+    image.decoding = 'async';
+    const caption = make('span', 'news-illustration-credit', art.credit + ' ↗');
+    image.addEventListener('error', () => {
+      image.remove();
+      caption.textContent = (art.type === 'portrait' ? 'View portrait · ' : '') + art.credit + ' ↗';
+    });
+    image.src = art.image;
+    preview.append(image, caption);
+    return preview;
+  }
+
   function resolveEntry(item, publications) {
     if (!item || !/^\d{4}-\d{2}-\d{2}$/.test(item.date || '') || !CATEGORY[item.kind]) return null;
     const date = new Date(item.date + 'T12:00:00Z');
@@ -99,7 +119,8 @@
     const hasYouTube = !!videoID && (videoHost === 'youtube.com' || videoHost === 'youtu.be');
     const institutionalImage = safeURL(item.image_url);
     const hasSimulation = simulation && simulation.dataset.newsId === item.id;
-    const hasMedia = hasSimulation || hasYouTube || item.kind === 'video' || !!institutionalImage;
+    const illustration = publicationImage(item);
+    const hasMedia = hasSimulation || illustration || hasYouTube || item.kind === 'video' || !!institutionalImage;
     const card = make('article', 'news-card' + (hasMedia ? ' news-card--video' : ' news-card--text') + (index === 0 ? ' news-card--latest' : '') + (item.image_variant === 'poster' ? ' news-card--poster' : ''));
     card.setAttribute('aria-roledescription', 'slide');
     card.setAttribute('aria-label', 'News ' + (index + 1) + ' of ' + count);
@@ -107,6 +128,9 @@
     if (hasSimulation) {
       card.classList.add('news-card--simulation');
       card.append(simulation);
+    } else if (illustration) {
+      card.classList.add('news-card--' + item.illustration.type);
+      card.append(illustration);
     } else if (hasYouTube) {
       const preview = linkTo(videoURL, '', 'news-thumbnail');
       preview.setAttribute('aria-label', 'Watch ' + item.title + ' on YouTube (opens in a new tab)');
@@ -211,7 +235,7 @@
   async function loadLatestNews() {
     try {
       const [newsResult, pubsResult] = await Promise.allSettled([
-        fetch('data/news.json?v=20261229-cv', { cache: 'no-cache' }).then(response => {
+        fetch('data/news.json?v=20261229-portraits', { cache: 'no-cache' }).then(response => {
           if (!response.ok) throw new Error('News feed HTTP ' + response.status);
           return response.json();
         }),

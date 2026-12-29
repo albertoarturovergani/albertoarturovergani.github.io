@@ -1,6 +1,6 @@
 {
   "updated_on": "2026-12-29",
-  "note": "Curated research, outreach, publications, awards and professional milestones, newest first, dating back to the DCP25 Best Poster Award on 11 July 2025. Videos show verified YouTube thumbnails; ERN 2026 uses the official corrected poster and PDF; publications are resolved by bibliography ID. Award dates use the event or publication date, as documented.",
+  "note": "Curated research, outreach, publications, awards and professional milestones, newest first, dating back to the DCP25 Best Poster Award on 11 July 2025. Talks use verified YouTube thumbnails when available; ERN 2026 uses the official corrected poster and PDF; publications are resolved by bibliography ID and may include a portrait or a figure. Award dates use the event or publication date, as documented.",
   "items": [
     {
       "id": "plos-comp-biol-acceptance-2026",
@@ -61,6 +61,21 @@
       ]
     },
     {
+      "id": "locatelli-2026",
+      "kind": "publication",
+      "date": "2026-08-07",
+      "publication_id": "rizzaLocatelli",
+      "description": "How do nerves guide tissue regeneration? In this profile for Pioneers in Neurology, we revisit Piera Locatelli’s experiments showing that rerouting a nerve in amphibians could trigger the growth of an extra limb.",
+      "action": "Read the publication",
+      "illustration": {
+        "type": "portrait",
+        "image": "assets/news/piera-locatelli.jpg",
+        "alt": "Piera Locatelli in a white coat, seated at her desk.",
+        "credit": "Fondo fotografico del Museo Camillo Golgi · Sistema Museale di Ateneo, Università di Pavia",
+        "source": "https://www.bibliotecadigitale.unipv.eu/entities/picture/5b410e0e-3936-417f-bb15-2d4b23450f8a"
+      }
+    },
+    {
       "id": "fede-digital-twin-2026",
       "kind": "publication",
       "date": "2026-06-11",
@@ -74,7 +89,14 @@
       "date": "2026-05-22",
       "publication_id": "vergani2026lombroso",
       "description": "A historical profile of Cesare Lombroso for the Pioneers in Neurology series.",
-      "action": "Read the publication"
+      "action": "Read the publication",
+      "illustration": {
+        "type": "portrait",
+        "image": "assets/news/cesare-lombroso.jpg",
+        "alt": "Cesare Lombroso seated, wearing round glasses and a dark suit.",
+        "credit": "Wellcome Collection · V0026740",
+        "source": "https://wellcomecollection.org/works/bbdhdq3v"
+      }
     },
     {
       "id": "windowed-detrending-2026",
@@ -82,7 +104,14 @@
       "date": "2026-05-13",
       "publication_id": "vergani2026effective",
       "description": "A windowed detrending method for correcting extreme capacitive artifacts in TMS-EEG recordings.",
-      "action": "Read the publication"
+      "action": "Read the publication",
+      "illustration": {
+        "type": "figure",
+        "image": "assets/news/paper_concept_computed.svg",
+        "alt": "Seven plots compare a bi-exponential fit with separate fits for the rise and decay of a capacitive artifact, showing how each method recovers the original oscillation.",
+        "credit": "View full figure (PDF)",
+        "source": "assets/news/paper_concept_computed.pdf"
+      }
     },
     {
       "id": "aps-best-review-article-award-2026",

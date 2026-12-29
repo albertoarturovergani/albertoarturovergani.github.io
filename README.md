@@ -18,6 +18,12 @@ The CV page includes original content, thesis details and activities from the fu
 
 ## Homepage latest news and TEDx video links
 
+The `illustration` field in `data/news.json` pairs a publication with a portrait or figure. Portraits open their collection records. The scientific figure opens its full PDF.
+
+- Piera Locatelli, Fig. 1 of [Rizza, Piseri and Vergani (2026)](https://doi.org/10.1007/s00415-026-14049-9). Image courtesy of the [Fondo fotografico del Museo Camillo Golgi, Sistema Museale di Ateneo, Università di Pavia](https://www.bibliotecadigitale.unipv.eu/entities/picture/5b410e0e-3936-417f-bb15-2d4b23450f8a). All rights reserved.
+- Cesare Lombroso. Photogravure. [Wellcome Collection](https://wellcomecollection.org/works/bbdhdq3v). Public Domain Mark. Image V0026740, used in [Vergani and Rizza (2026)](https://doi.org/10.1007/s00415-026-13854-6).
+- The windowed detrending SVG preview and [original PDF](https://github.com/albertoarturovergani/windowedDetrend/blob/main/scripts/images/paper_concept_computed.pdf) come from the same figure in the authors’ repository.
+
 The PLOS Computational Biology acceptance includes the [three-model autorhythm replay from SZcerebellumModel](https://github.com/albertoarturovergani/SZcerebellumModel/tree/d537edd30fed60cf036e7824acb69eee35a1e707/videos). The player uses a compressed 1080p H.264 copy of the complete 0 Hz video in `assets/autoritmo_three_models.mp4` and the original poster in `assets/autoritmo_three_models_preview.png`. Browsers without H.264 support use the 720p VP9 copy in `assets/autoritmo_three_models.webm`. The figure in `index.html` also works without JavaScript. Its `data-news-id` matches the acceptance in `data/news.json` so it follows that story as new items are added.
 
 The homepage `Latest news` section combines **publications, outreach events, and videos** in a dated editorial feed. Edit `data/news.json` to add or update verified news items. `assets/news.js` displays one eligible item at a time, newest first. The acceptance date is used for manuscript acceptances. `assets/news.css` styles responsive cards. Publication items refer to a verified BibTeX entry using `publication_id` and are resolved against the generated `data/publications.json`, so title, venue and DOI are kept in sync.
