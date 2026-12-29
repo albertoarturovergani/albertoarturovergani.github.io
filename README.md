@@ -6,7 +6,7 @@ This is a lightweight static site hosted by GitHub Pages. It includes the comple
 
 ## Pages
 
-- `index.html` — homepage with research areas, latest news (events, videos and publications), academic path, **all four education qualifications**, recognition, science/art and contact links.
+- `index.html` — homepage with research areas, latest news (events, videos and publications), recognition, positions, teaching, **all four education qualifications**, science/art and contact links.
 - `cv.html` — **full academic CV**, with the same section structure as the research CV: Introduction; Prizes, Proposals and Fellowships; Academic Information (Positions, Collaborations, Visiting periods, Teaching, Tutoring, Commissions, Memberships, Chairing, Event Organization, Journals Engagement, References, Education); Presentations (Talks, Posters, Seminars); Continuous learning (Workshops, Schools, Courses); Extra Information (Programming skills, Third mission, other academic and non-academic activities); Neuroscience Art; Scientific Outcomes.
 - `publications.html` — complete BibTeX-based bibliography, filterable by **topic, publication type and year**, with text search. Topics can overlap.
 - `neural-turing-lab.html` — interactive Neural Turing Patterns SNN laboratory, linked from Brain Art, with **51,200 neurons (160 × 160 E and 160 × 160 I)** and **Sharp / Smooth** display modes. It offers four spiking neuron models (LIF, adaptive LIF, Izhikevich and Hodgkin–Huxley), six presets (**Spots, Labyrinth, Islands, Traveling waves, Spiral waves, Brunel-balanced**), adjustable E→E / E→I / I→E / I→I coupling, local and inhibitory radii, delay, characteristic conduction speed, and a Gaussian central stimulation input. It also includes visualization-only 2D / 3D height-map / rolled-sheet modes, rotatable 3D projection, relief and roll controls, and palette / hue / contrast adjustments; the PNG export reflects the selected view, and JSON records the display settings.
@@ -105,7 +105,7 @@ Google Scholar, Scopus and OpenAlex metrics are entered manually in `cv.html`, a
 
 ## Downloadable PDF version of the CV
 
-A visitor-facing **Download full CV (PDF)** link is available on `cv.html` and near Education on `index.html`. The linked file is `assets/Alberto_Arturo_Vergani_CV.pdf`, currently a 35-page A4 rendering of the complete CV (29 December 2026). Its numbered citations link to the 88 IEEE-style references, listed in reverse chronological order from [88] to [1]. Conference entries follow the year of the event, including explicitly marked drafts and submissions. Each title opens the matching web record. The accepted PLOS Computational Biology manuscript and its Zenodo preprint share record [84]. Conference drafts are explicitly identified. It keeps the education, appointments, awards, talks, continuing training, research activities and art sections.
+A visitor-facing **Download full CV (PDF)** link is available on `cv.html` and near Education on `index.html`. The linked file is `assets/Alberto_Arturo_Vergani_CV.pdf`, currently a 35-page A4 rendering of the complete CV (29 December 2026). Its numbered citations link to the 88 IEEE-style references, listed in reverse chronological order from [88] to [1]. Conference entries follow the year of the event. Submitted abstracts are labelled as such. Each title opens the matching web record. The accepted PLOS Computational Biology manuscript and its Zenodo preprint share record [84]. It keeps the education, appointments, awards, talks, continuing training, research activities and art sections.
 
 **Maintenance:** Updating `cv.html` does not automatically regenerate the PDF. Replace the PDF in `assets/` when the CV changes. You can also ask ChatGPT to regenerate it and update the repository. The PDF requires a separate update after substantive CV edits.
 
@@ -143,7 +143,7 @@ The parser in `scripts/build_data.py` retains the exact BibTeX block for each in
 
 ## November 2026 refinements: discoverability and communication
 
-- The homepage `Positions` section no longer duplicates the Education overview immediately below it.
+- The homepage shows Teaching between Positions and Training. Keep the hours in the homepage, full CV and PDF in sync. Include scheduled hours separately and exclude activities without a recorded duration.
 - The Training cards link thesis **titles** directly to the available DOI landing pages. The diploma project has no invented thesis link.
 - `Recognition` now lists all seven prizes and five winning proposals from the Full CV, with available links. Fellowships remain in the detailed CV.
 - Publications are searchable by **partial or full title**, with word suggestions derived from real publication titles. The title search sits under the topic filters.
@@ -151,7 +151,7 @@ The parser in `scripts/build_data.py` retains the exact BibTeX block for each in
 - All 11 records coauthored with Elisabetta Binaghi carry Computer science, Computational intelligence, Soft computing, Machine learning and Medical informatics tags. The build also applies these five tags to new coauthored records. Neuroscience and MRI/fMRI tags remain specific to the neuroimaging works; the oral disease risk assessment paper and the two general methods papers do not carry Neuroscience.
 - Abstracts are manually maintained in each record's `abstract` field in `vergani_scholar.bib`; empty fields indicate that the text is still to be supplied. Publication titles link to the DOI or available source, with Google Scholar and Scopus discovery links below; Copy BibTeX remains available. The publication cards show an expandable Abstract panel only for records with supplied text.
 - The research word cloud now includes explicitly curated semantic families and related-term neighborhoods in `content/wordcloud.json`. Hovering or keyboard-focusing an SVG word smoothly brings related concepts near it, while clicking the word continues to filter the bibliography. Reduced-motion preferences are honored, and mobile visitors keep clickable keywords.
-- The Contact details section links academic profiles and a direct mailto email link.
+- Contact details includes a thesis enquiry link and academic profiles.
 
 ## November 2026: Obsidian website and topology visualizations
 

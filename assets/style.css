@@ -557,5 +557,31 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .cv-aside .teaching-area-link{padding-left:34px}
 .cv-main .teaching-area,.cv-main .teaching-role{scroll-margin-top:100px;line-height:1.35}
 .cv-main .teaching-area{color:var(--accent);font-size:1.125rem;margin:30px 0 16px;padding-bottom:10px;border-bottom:1px solid #40594a}
-.cv-main #teaching+.teaching-area{margin-top:16px}
+.cv-main .teaching-hours-note+.teaching-area{margin-top:16px}
 .cv-main .teaching-role{font-size:1rem;margin:18px 0 10px;color:var(--ink)}
+
+.cv-main #teaching,.cv-main .teaching-area,.cv-main .teaching-role,.teaching-summary h3,.teaching-breakdown>div{display:flex;align-items:baseline;justify-content:space-between;gap:14px}
+.teaching-hours{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--accent);font-weight:700}
+.cv-main .teaching-role .teaching-hours,.teaching-breakdown dd{color:var(--ink-2)}
+.cv-main .teaching-hours-note{color:var(--muted);font-size:.875rem;line-height:1.6}
+
+/* Homepage teaching summary and thesis enquiries. */
+.teaching-section{background:#141a17}
+.recognition-more .text-link,.teaching-section .text-link{white-space:normal;max-width:100%}
+.teaching-section .career-heading .teaching-total{font-size:1.375rem;line-height:1.25;margin:24px 0 0}
+.teaching-section .career-heading .teaching-hours-note{margin-top:10px;line-height:1.65}
+.teaching-summary{min-width:0}
+.teaching-summary article{padding:22px 0;border-top:1px solid #40594a}
+.teaching-summary article:last-child{padding-bottom:0}
+.teaching-summary h3{font-size:clamp(1.05rem,1.65vw,1.35rem);line-height:1.35;margin:0}
+.teaching-summary h3 a:hover,.teaching-breakdown a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+.teaching-summary p,.teaching-breakdown{font-size:.92rem;line-height:1.65;color:var(--ink-2);margin:7px 0 0}
+.teaching-breakdown dd{margin:0;font-size:1rem}
+.teaching-breakdown dt{font-weight:650}
+.teaching-breakdown>div{margin-top:12px}
+.teaching-breakdown>div+div{margin-top:6px}
+.thesis-enquiries{max-width:54ch;margin-top:32px}
+.thesis-enquiries h3{font-size:1.2rem;line-height:1.4;margin-bottom:12px;color:var(--accent)}
+.contact-section .thesis-enquiries p{color:var(--ink-2);font-size:.96rem;line-height:1.75;margin:0 0 15px}
+@media(min-width:801px) and (max-width:960px){.header-inner{gap:12px}.site-nav{gap:11px}.site-nav .nav-contact{padding:10px 11px;margin:0}.site-nav .nav-contact span{display:none}.brand-type small{letter-spacing:.03em}}
+@media(max-width:580px){.teaching-section .career-layout{gap:24px}.teaching-summary h3,.teaching-breakdown>div{gap:10px}.teaching-summary article{padding:18px 0}}

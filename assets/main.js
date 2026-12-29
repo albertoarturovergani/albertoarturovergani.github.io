@@ -507,7 +507,7 @@ function renderBibliography(items) {
 async function initializePublications() {
   if (!document.getElementById('featured-publications') && !document.getElementById('publication-list')) return;
   try {
-    const response = await fetch('data/publications.json?v=cv-order-20261229', { cache: 'no-cache' });
+    const response = await fetch('data/publications.json?v=44e3503131', { cache: 'no-cache' });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     if (!Array.isArray(data.items)) throw new Error('Invalid publication data');
