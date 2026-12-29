@@ -552,3 +552,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .topic-tags span{font-size:11.5px}
 .cv-main{font-size:16px;line-height:1.8}
 @media(max-width:800px){.site-nav{background:#18231b;border-bottom-color:#35483d;box-shadow:0 20px 30px #071109b3}}
+
+/* Teaching areas and roles in the academic CV. */
+.cv-aside .teaching-area-link{padding-left:34px}
+.cv-main .teaching-area,.cv-main .teaching-role{scroll-margin-top:100px;line-height:1.35}
+.cv-main .teaching-area{color:var(--accent);font-size:1.125rem;margin:30px 0 16px;padding-bottom:10px;border-bottom:1px solid #40594a}
+.cv-main #teaching+.teaching-area{margin-top:16px}
+.cv-main .teaching-role{font-size:1rem;margin:18px 0 10px;color:var(--ink)}
