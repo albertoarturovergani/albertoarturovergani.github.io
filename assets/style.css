@@ -514,7 +514,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .site-nav .nav-contact{background:#245039;border-color:#477b59;color:var(--ink)}
 .site-nav .nav-contact:hover{background:#306947;border-color:#72c795;color:var(--ink)}
 .hero{background:radial-gradient(circle at 76% 19%,#263a2c 0%,transparent 39%),linear-gradient(118deg,#141a17,#19271d 66%,#141a17)}
-.hero h1 span,.hero-lead em,.pub-hero h1 em,.cv-hero h1 em{color:#9fe2b5}
+.hero h1 span,.hero-lead em,.research-statement,.pub-hero h1 em,.cv-hero h1 em{color:#9fe2b5}
 .hero-description,.hero-affiliation{color:#c6d7ca}
 .hero-affiliation{background:rgba(17,29,21,.94);border-color:#41614c;box-shadow:inset 3px 0 0 var(--accent)}
 .button-primary{background:var(--accent);color:#102018}
