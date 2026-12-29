@@ -50,6 +50,14 @@
     if (text !== undefined) el.textContent = String(text);
     return el;
   };
+  // Embedded browsers can play WebM even when they lack replaceChildren.
+  const replaceContent = (container, ...nodes) => {
+    if (container.replaceChildren) container.replaceChildren(...nodes);
+    else {
+      container.textContent = '';
+      container.append(...nodes);
+    }
+  };
   const safeURL = value => {
     try {
       const url = new URL(String(value || ''));
@@ -226,7 +234,7 @@
         if (index === active) return;
         if (replay?.isConnected && entries[index].id !== simulation.dataset.newsId) stopReplay();
         active = index;
-        target.replaceChildren(cardFor(entries[active], active, entries.length));
+        replaceContent(target, cardFor(entries[active], active, entries.length));
         if (position) position.textContent = (active + 1) + ' / ' + entries.length;
         if (controls) controls.hidden = entries.length < 2;
         if (previous) previous.disabled = active === 0;
@@ -241,7 +249,7 @@
       };
 
       if (dots) {
-        dots.replaceChildren(...entries.map((entry, i) => {
+        replaceContent(dots, ...entries.map((entry, i) => {
           const dot = make('button', 'news-dot');
           dot.type = 'button';
           dot.setAttribute('aria-label', 'Show item ' + (i + 1) + ': ' + entry.title);
