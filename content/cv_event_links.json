@@ -29,38 +29,59 @@
     "teaching": 21
   },
   "new_event_link_occurrences": 114,
-  "undated_records": [
+  "undated_records": [],
+  "seminar_dates": [
     {
       "section": "seminars",
-      "original_text": "Long-range and local circuits for top-down modulation of visual cortex processing by Zhang, Siyu, et al, NeOpto Team Journal Club, Institut de Neurosciences de la Timone (INT), Aix Marseille University, Marseille, France"
+      "original_text": "The Hidden Spatial Dimension of Alpha: 10-Hz Perceptual Echoes by Lozano-Soldevilla and VanRullen, NeOpto Team Journal Club, Institut de Neurosciences de la Timone (INT), Aix Marseille University, Marseille, France",
+      "date": "2021-07-05",
+      "date_basis": "Supplied by the author"
     },
     {
       "section": "seminars",
-      "original_text": "The Hidden Spatial Dimension of Alpha: 10-Hz Perceptual Echoes by Lozano-Soldevilla and VanRullen, NeOpto Team Journal Club, Institut de Neurosciences de la Timone (INT), Aix Marseille University, Marseille, France"
+      "original_text": "Long-range and local circuits for top-down modulation of visual cortex processing by Zhang, Siyu, et al, NeOpto Team Journal Club, Institut de Neurosciences de la Timone (INT), Aix Marseille University, Marseille, France",
+      "date": "2021-05-10",
+      "date_basis": "Supplied by the author"
     },
     {
       "section": "seminars",
-      "original_text": "Paradoxical Effects of External Modulation of Inhibitory Interneurons by Tsodyks et al 1997, NeOpto Team Journal Club, Institut de Neurosciences de la Timone (INT), Aix Marseille University, Marseille, France"
+      "original_text": "Discussion on Functional Connectivity in fMRI and its relation with Cell Assembly Hypothesis , Middlesex University, London, UK",
+      "date": "2021-02-19",
+      "date_basis": "Nearest working day to the date supplied by the author",
+      "supplied_date": "2021-02-20"
     },
     {
       "section": "seminars",
-      "original_text": "Introduction to the NeOpto Team , NeOpto Team Journal Club, Institut de Neurosciences de la Timone (INT), Aix Marseille University, Marseille, France"
+      "original_text": "Paradoxical Effects of External Modulation of Inhibitory Interneurons by Tsodyks et al 1997, NeOpto Team Journal Club, Institut de Neurosciences de la Timone (INT), Aix Marseille University, Marseille, France",
+      "date": "2020-06-03",
+      "date_basis": "Supplied by the author"
     },
     {
       "section": "seminars",
-      "original_text": "Comparison of Validity Indexes for Fuzzy Clusters of fMRI Data , Middlesex University, London, UK"
+      "original_text": "Introduction to the NeOpto Team , NeOpto Team Journal Club, Institut de Neurosciences de la Timone (INT), Aix Marseille University, Marseille, France",
+      "date": "2020-04-03",
+      "date_basis": "Nearest working day to the date supplied by the author",
+      "supplied_date": "2020-04-04"
     },
     {
       "section": "seminars",
-      "original_text": "Discussion on Functional Connectivity in fMRI and its relation with Cell Assembly Hypothesis , Middlesex University, London, UK"
+      "original_text": "Comparison of Validity Indexes for Fuzzy Clusters of fMRI Data , Middlesex University, London, UK",
+      "date": "2019-10-10",
+      "date_basis": "Supplied by the author"
     },
     {
       "section": "seminars",
-      "original_text": "Spectral Analysis of RS-fMRI Images , Villa del Grumello, Como, Italy"
+      "original_text": "Spectral Analysis of RS-fMRI Images , Villa del Grumello, Como, Italy",
+      "date": "2018-05-07",
+      "date_basis": "Nearest working day to the date supplied by the author",
+      "supplied_date": "2018-05-06"
     },
     {
       "section": "seminars",
-      "original_text": "Gender Differences in RS-fMRI Images , University of Genoa, Genoa, Italy"
+      "original_text": "Gender Differences in RS-fMRI Images , University of Genoa, Genoa, Italy",
+      "date": "2017-07-10",
+      "date_basis": "Nearest working day to the date supplied by the author",
+      "supplied_date": "2017-07-09"
     }
   ],
   "exact_duplicates_removed": [
