@@ -560,7 +560,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .cv-main .teaching-hours-note+.teaching-area{margin-top:16px}
 .cv-main .teaching-role{font-size:1rem;margin:18px 0 10px;color:var(--ink)}
 
-.cv-main #teaching,.cv-main .teaching-area,.cv-main .teaching-role,.teaching-summary h3{display:flex;align-items:baseline;justify-content:space-between;gap:14px}
+.cv-main #teaching,.cv-main .teaching-area,.cv-main .teaching-role{display:flex;align-items:baseline;justify-content:space-between;gap:14px}
 .teaching-hours{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--accent);font-weight:700}
 .cv-main .teaching-role .teaching-hours{color:var(--ink-2)}
 .cv-main .teaching-hours-note{color:var(--muted);font-size:.875rem;line-height:1.6}
@@ -568,38 +568,36 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 /* Homepage teaching summary and thesis enquiries. */
 .teaching-section{background:#141a17}
 .recognition-more .text-link,.teaching-section .text-link{white-space:normal;max-width:100%}
-.teaching-section .career-heading .teaching-total{font-size:1.375rem;line-height:1.25;margin:24px 0 0}
-.teaching-section .career-heading .teaching-hours-note{margin-top:10px;line-height:1.65}
-.teaching-summary{min-width:0}
-.teaching-summary article{padding:22px 0;border-top:1px solid #40594a}
-.teaching-summary article:last-child{padding-bottom:0}
-.teaching-summary h3{font-size:clamp(1.05rem,1.65vw,1.35rem);line-height:1.35;margin:0}
-.teaching-summary h3 a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
-.teaching-summary p{font-size:.92rem;line-height:1.65;color:var(--ink-2);margin:7px 0 0}
 .thesis-enquiries{max-width:54ch;margin-top:32px}
 .thesis-enquiries h3{font-size:1.2rem;line-height:1.4;margin-bottom:12px;color:var(--accent)}
 .contact-section .thesis-enquiries p{color:var(--ink-2);font-size:.96rem;line-height:1.75;margin:0 0 15px}
 @media(min-width:801px) and (max-width:960px){.header-inner{gap:12px}.site-nav{gap:11px}.site-nav .nav-contact{padding:10px 11px;margin:0}.site-nav .nav-contact span{display:none}.brand-type small{letter-spacing:.03em}}
-@media(max-width:580px){.teaching-section .career-layout{gap:24px}.teaching-summary h3{gap:10px}.teaching-summary article{padding:18px 0}}
 
 /* Homepage mentoring, publication totals and dated citation metrics. */
 .teaching-section{padding-bottom:clamp(36px,5vw,64px)}
 .teaching-section+.art-section{padding-top:clamp(36px,5vw,64px);border-top:1px solid var(--line)}
-.teaching-section .career-heading .career-more{margin-top:12px}
-.teaching-section .career-heading .tutoring-total{border-top:1px solid #40594a;padding-top:22px}
-.teaching-section .career-heading .tutoring-total strong{color:var(--accent);font-weight:700}
+.teaching-overview{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:40px}
+.teaching-overview h2 em{display:block}
+.teaching-totals{display:grid;gap:18px}
+.teaching-totals .profile-total strong{min-width:1.75em;text-align:right;font-variant-numeric:tabular-nums}
+.teaching-totals .profile-total{grid-template-columns:max-content 1fr}
+.teaching-totals a+a{border-top:1px solid #40594a;padding-top:18px}
+@media(max-width:720px){
+ .teaching-overview{grid-template-columns:minmax(0,1fr);gap:28px}
+ .teaching-overview h2 em{display:inline}
+ .teaching-totals{justify-self:start;max-width:100%}
+}
 .production-section{background:#17221b;border-block:1px solid var(--line)}
 .production-section .section-heading{align-items:flex-end;gap:24px}
-.production-total{display:grid;grid-template-columns:auto auto;align-items:center;gap:16px;flex-shrink:0;color:var(--ink);font-weight:650;font-size:1.04rem;line-height:1.4}
-.production-total strong{font-size:clamp(3.5rem,5.8vw,4.75rem);letter-spacing:-.055em;font-weight:650;line-height:1;color:var(--accent)}
-.production-total .text-link{display:flex;width:fit-content;margin-top:5px;padding-bottom:3px}
-.production-total:hover .text-link{color:#e2fff9;border-color:currentColor}
+.profile-total{display:grid;grid-template-columns:auto auto;align-items:center;gap:16px;flex-shrink:0;color:var(--ink);font-weight:650;font-size:1.04rem;line-height:1.4}
+.profile-total strong{font-size:clamp(3.5rem,5.8vw,4.75rem);letter-spacing:-.055em;font-weight:650;line-height:1;color:var(--accent)}
+.profile-total .text-link{display:flex;width:fit-content;margin-top:5px;padding-bottom:3px}
+.profile-total:hover .text-link{color:#e2fff9;border-color:currentColor}
 @media(max-width:800px){.production-section .section-heading{align-items:flex-start}.production-total{margin-top:16px}.production-section .production-total .text-link{margin-top:3px}}
 .production-counts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 32px;margin:0 0 52px}
 .production-counts>div{border-top:1px solid #40594a;padding-top:16px;display:grid;align-content:start}
 .production-counts dt{font-weight:650;font-size:1rem;line-height:1.45}
 .production-counts dd{grid-row:1;color:var(--accent);font-size:clamp(2rem,3.8vw,3rem);font-weight:600;line-height:1.15;letter-spacing:-.04em;margin:0 0 5px}
-.production-counts small{display:block;color:var(--muted);font-size:.84rem;margin-top:3px;font-weight:400}
 .production-detail{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(320px,1fr);align-items:start;gap:clamp(32px,6vw,88px)}
 .production-detail h3{margin:0 0 20px;font-size:clamp(1.35rem,2.2vw,1.7rem);font-weight:620;line-height:1.3}
 .accepted-list{list-style:none;padding:0;margin:0}
