@@ -143,6 +143,24 @@
     footer.append(actions);
     body.append(footer);
     card.append(body);
+
+    if (item.kind === 'award' && item.certificate) {
+      const pdf = safeURL(item.certificate.pdf);
+      const image = safeURL(item.certificate.image);
+      if (pdf && image) {
+        card.classList.add('news-card--certificate');
+        const preview = linkTo(pdf, '', 'news-certificate');
+        const img = make('img');
+        img.src = image;
+        img.alt = item.certificate.alt || item.title;
+        img.width = 1320;
+        img.height = 1020;
+        img.decoding = 'async';
+        img.addEventListener('error', () => img.remove());
+        preview.append(img, make('span', 'news-action', 'View certificate (PDF) ↗'));
+        card.append(preview);
+      }
+    }
     return card;
   }
 

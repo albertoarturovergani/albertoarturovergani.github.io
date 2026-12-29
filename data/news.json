@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-11-22",
+  "updated_on": "2026-12-29",
   "note": "Curated research, outreach, publications, awards and professional milestones, newest first, dating back to the DCP25 Best Poster Award on 11 July 2025. Videos show verified YouTube thumbnails; ERN 2026 uses the official corrected poster and PDF; publications are resolved by bibliography ID. Award dates use the event or publication date, as documented.",
   "items": [
     {
@@ -77,6 +77,11 @@
       "url": "https://doi.org/10.1152/advan.00119.2024",
       "source": "American Physiological Society · Advances in Physiology Education",
       "action": "Read the award-winning article",
+      "certificate": {
+        "image": "https://albertoarturovergani.github.io/assets/aps-2026-best-review-article-award.webp",
+        "pdf": "https://albertoarturovergani.github.io/assets/aps-2026-best-review-article-award.pdf",
+        "alt": "American Physiological Society 2026 Best Review Article Award certificate for Alberto Arturo Vergani’s review of Hans Berger"
+      },
       "date_note": "Winner notified on 18 March 2026; the American Physiological Society publicly highlighted the award on 4 May 2026."
     },
     {

@@ -116,3 +116,14 @@
 @media(max-width:540px){
   .news-card--poster .news-thumbnail--poster{height:305px;padding:7px}
 }
+
+/* Keep the entire signed certificate visible next to the award details. */
+.news-card--certificate{grid-template-columns:minmax(0,1fr) 36%}
+.news-certificate{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:22px 28px 20px 0}
+.news-certificate img{width:100%;height:auto;border-radius:4px;box-shadow:0 4px 16px #0003}
+.news-certificate:hover .news-action{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:900px){
+  .news-card--certificate{grid-template-columns:minmax(0,1fr)}
+  .news-card--certificate .news-card-body{min-height:0}
+  .news-certificate{width:min(100%,480px);justify-self:center;padding:0 20px 23px}
+}
