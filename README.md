@@ -101,7 +101,7 @@ The original BibTeX was cleaned to **84 unique entries**: 26 journal items, 50 c
 
 ## Research metrics
 
-Google Scholar and Scopus metrics are entered manually in `cv.html`, and their measurement date appears in the Scientific Outcomes section only. The website does not display a global last-updated date.
+Google Scholar, Scopus and OpenAlex metrics are entered manually in `cv.html`, and their measurement date appears in the Scientific Outcomes section only. The website does not display a global last-updated date.
 
 ## Downloadable PDF version of the CV
 
