@@ -246,6 +246,28 @@
       "count": 1,
       "family": "modelling",
       "related": []
+    },
+    {
+      "id": "dti",
+      "label": "DTI",
+      "count": 1,
+      "family": "methods",
+      "related": [
+        "mri",
+        "neuroimaging",
+        "dwi"
+      ]
+    },
+    {
+      "id": "dwi",
+      "label": "DWI",
+      "count": 1,
+      "family": "methods",
+      "related": [
+        "mri",
+        "neuroimaging",
+        "dti"
+      ]
     }
   ]
 }

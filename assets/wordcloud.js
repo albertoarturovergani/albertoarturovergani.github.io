@@ -60,10 +60,11 @@
     for (let i = 0; i < sorted.length; i++) {
       const item = sorted[i];
       const font = 17 + 24 * Math.pow(Math.log1p(item.count) / Math.log1p(max), .92);
+      const matches = item.count + (item.count === 1 ? ' matching research record' : ' matching research records');
       const mobileLink = document.createElement('a');
       mobileLink.className = 'brain-cloud-chip';
       mobileLink.href = escapeForUrl(item.id);
-      mobileLink.title = item.count + ' matching research records';
+      mobileLink.title = matches;
       const mobileLabel = document.createElement('span');
       mobileLabel.textContent = item.label;
       const mobileCount = document.createElement('small');
@@ -106,9 +107,9 @@
           anchor.setAttribute('href', escapeForUrl(item.id));
           anchor.setAttribute('class', 'brain-cloud-word');
           anchor.setAttribute('aria-label',
-            item.label + ': show ' + item.count + ' matching research records');
+            item.label + ': show ' + matches);
           const tooltip = makeSvg('title');
-          tooltip.textContent = item.label + ' · ' + item.count + ' records';
+          tooltip.textContent = item.label + ' · ' + matches;
           anchor.append(tooltip);
           text.replaceWith(anchor);
           anchor.append(text);

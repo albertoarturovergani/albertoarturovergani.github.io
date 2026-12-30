@@ -314,7 +314,8 @@ function renderBibliography(items) {
     if (context) {
       context.replaceChildren();
       if (refs.size || keyword) {
-        const keywordName = keyword ? keyword.replace(/-/g, ' ').replace(/\b\w/g, x => x.toUpperCase()) : '';
+        const keywordName = /^(dti|dwi)$/.test(keyword) ? keyword.toUpperCase() :
+          keyword.replace(/-/g, ' ').replace(/\b\w/g, x => x.toUpperCase());
         context.append(makeEl('span', '', keyword ? `Research keyword: ${keywordName}` : `Selected references from the CV (${refs.size})`));
         const showAll = makeEl('button', 'context-clear', 'Clear research focus');
         showAll.type = 'button';
@@ -507,7 +508,7 @@ function renderBibliography(items) {
 async function initializePublications() {
   if (!document.getElementById('featured-publications') && !document.getElementById('publication-list')) return;
   try {
-    const response = await fetch('data/publications.json?v=44e3503131', { cache: 'no-cache' });
+    const response = await fetch('data/publications.json?v=02fc1e2841', { cache: 'no-cache' });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     if (!Array.isArray(data.items)) throw new Error('Invalid publication data');

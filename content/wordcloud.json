@@ -286,6 +286,34 @@
       "topics": [],
       "pattern": "\\bfMRI\\b|\\bMRI\\b|magnetic resonance",
       "family": "methods"
+    },
+    {
+      "id": "dti",
+      "label": "DTI",
+      "references": [
+        "fabbrizzi2026digitaltwin"
+      ],
+      "pattern": "\\bDTI\\b|diffusion[- ]tensor imaging",
+      "family": "methods",
+      "related": [
+        "mri",
+        "neuroimaging",
+        "dwi"
+      ]
+    },
+    {
+      "id": "dwi",
+      "label": "DWI",
+      "references": [
+        "fabbrizzi2026digitaltwin"
+      ],
+      "pattern": "\\bDWI\\b|diffusion[- ]weighted (?:MR )?imaging",
+      "family": "methods",
+      "related": [
+        "mri",
+        "neuroimaging",
+        "dti"
+      ]
     }
   ]
 }
