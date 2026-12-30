@@ -124,7 +124,8 @@
     "eeg",
     "neuroimaging",
     "cognitive-decline",
-    "neuroengineering"
+    "neuroengineering",
+    "brain-and-cognitive-resilience"
   ],
   "taddeini2025extended": [
     "neuroscience",
@@ -162,7 +163,8 @@
     "computer-science",
     "brain-modelling",
     "cerebellum",
-    "schizophrenia"
+    "schizophrenia",
+    "brain-and-cognitive-resilience"
   ],
   "faris2025cerebellar": [
     "neuroscience",
@@ -181,14 +183,16 @@
     "computer-science",
     "brain-modelling",
     "cerebellum",
-    "schizophrenia"
+    "schizophrenia",
+    "brain-and-cognitive-resilience"
   ],
   "vergani2025neurobridge": [
     "neuroscience",
     "computer-science",
     "brain-modelling",
     "cerebellum",
-    "schizophrenia"
+    "schizophrenia",
+    "brain-and-cognitive-resilience"
   ],
   "amato2025cns": [
     "neuroscience",
@@ -222,14 +226,16 @@
     "computer-science",
     "brain-modelling",
     "cerebellum",
-    "schizophrenia"
+    "schizophrenia",
+    "brain-and-cognitive-resilience"
   ],
   "vergani2025cns": [
     "neuroscience",
     "computer-science",
     "brain-modelling",
     "cerebellum",
-    "schizophrenia"
+    "schizophrenia",
+    "brain-and-cognitive-resilience"
   ],
   "vergani2025saccadic": [
     "neuroscience",
@@ -322,14 +328,16 @@
     "brain-modelling",
     "dopamine",
     "neuroengineering",
-    "parkinson"
+    "parkinson",
+    "basal-ganglia"
   ],
   "Mazzeo2023": [
     "neuroscience",
     "computer-science",
     "machine-learning",
     "cognitive-decline",
-    "neuroengineering"
+    "neuroengineering",
+    "brain-and-cognitive-resilience"
   ],
   "vergani2023electrophysiology": [
     "neuroscience",
@@ -387,13 +395,15 @@
   "vergani2021modulation": [
     "neuroscience",
     "computer-science",
-    "brain-modelling"
+    "brain-modelling",
+    "visual-cortex"
   ],
   "vergani2021simulating": [
     "neuroscience",
     "computer-science",
     "brain-modelling",
-    "spiking-networks"
+    "spiking-networks",
+    "visual-cortex"
   ],
   "huyck2020hot": [
     "neuroscience",
@@ -522,7 +532,8 @@
   ],
   "vergani2012bscthesis": [
     "neuroscience",
-    "cognitive-decline"
+    "cognitive-decline",
+    "brain-and-cognitive-resilience"
   ],
   "Faris2027SIRSCerebellarMicrocircuit": [
     "neuroscience",

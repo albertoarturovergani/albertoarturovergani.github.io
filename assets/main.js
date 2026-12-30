@@ -113,6 +113,8 @@ const TOPIC_NAMES = Object.freeze({
   "eeg": "EEG & electrophysiology",
   "neuroimaging": "MRI & fMRI",
   "cerebellum": "Cerebellum",
+  "basal-ganglia": "Basal Ganglia",
+  "visual-cortex": "Visual Cortex",
   "cognitive-decline": "Alzheimer's & cognitive decline",
   "schizophrenia": "Schizophrenia",
   "brain-stimulation": "Brain stimulation & TMS",
@@ -508,7 +510,7 @@ function renderBibliography(items) {
 async function initializePublications() {
   if (!document.getElementById('featured-publications') && !document.getElementById('publication-list')) return;
   try {
-    const response = await fetch('data/publications.json?v=02fc1e2841', { cache: 'no-cache' });
+    const response = await fetch('data/publications.json?v=21d9e50f9a', { cache: 'no-cache' });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     if (!Array.isArray(data.items)) throw new Error('Invalid publication data');

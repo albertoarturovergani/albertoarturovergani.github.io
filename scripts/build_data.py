@@ -28,7 +28,7 @@ ABSTRACT_SOURCES_FILE = ROOT / 'content' / 'abstract_sources.json'
 REPOSITORIES_FILE = ROOT / 'content' / 'repositories.json'
 PUBLICATION_VIDEOS_FILE = ROOT / 'content' / 'publication_videos.json'
 
-TOPICS = {'neuroscience', 'cognitive-science', 'brain-and-cognitive-resilience', 'computer-science', 'computational-intelligence', 'soft-computing', 'medical-informatics', 'history', 'neuroengineering', 'education', 'brain-modelling', 'machine-learning', 'eeg', 'neuroimaging', 'cerebellum', 'cognitive-decline', 'schizophrenia', 'brain-stimulation', 'spiking-networks', 'dopamine', 'neurodevelopment', 'parkinson', 'autism', 'other'}
+TOPICS = {'neuroscience', 'cognitive-science', 'brain-and-cognitive-resilience', 'computer-science', 'computational-intelligence', 'soft-computing', 'medical-informatics', 'history', 'neuroengineering', 'education', 'brain-modelling', 'machine-learning', 'eeg', 'neuroimaging', 'cerebellum', 'basal-ganglia', 'visual-cortex', 'cognitive-decline', 'schizophrenia', 'brain-stimulation', 'spiking-networks', 'dopamine', 'neurodevelopment', 'parkinson', 'autism', 'other'}
 
 BINAGHI_TOPICS = ('computer-science', 'computational-intelligence', 'soft-computing', 'machine-learning', 'medical-informatics')
 
@@ -219,6 +219,10 @@ def infer_topics(entry: dict[str, str]) -> list[str]:
         found.append('neuroimaging')
     if re.search(r'cerebell|deep nuclei|saccadic dysmetria',t):
         found.append('cerebellum')
+    if re.search(r'\bbasal ganglia\b', t):
+        found.append('basal-ganglia')
+    if re.search(r'\bvisual cort(?:ex|ices)\b|\bV1\b', t, re.I):
+        found.append('visual-cortex')
     if re.search(r'alzheimer|dementia|cognitive decline|subjective cognitive|mild cognitive impairment|\bmci\b|\bscd\b',t):
         found.append('cognitive-decline')
     if re.search(r'schizophren|psychosis',t):

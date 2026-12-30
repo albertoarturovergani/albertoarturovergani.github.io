@@ -55,6 +55,22 @@
       "family": "concepts"
     },
     {
+      "id": "basal-ganglia",
+      "label": "Basal Ganglia",
+      "topics": [
+        "basal-ganglia"
+      ],
+      "family": "concepts"
+    },
+    {
+      "id": "visual-cortex",
+      "label": "Visual Cortex",
+      "topics": [
+        "visual-cortex"
+      ],
+      "family": "concepts"
+    },
+    {
       "id": "schizophrenia",
       "label": "Schizophrenia",
       "topics": [

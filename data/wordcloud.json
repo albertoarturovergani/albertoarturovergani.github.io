@@ -94,6 +94,13 @@
       ]
     },
     {
+      "id": "brain-resilience",
+      "label": "Brain Resilience",
+      "count": 10,
+      "family": "pathology",
+      "related": []
+    },
+    {
       "id": "history-of-neuroscience",
       "label": "History of Neuroscience",
       "count": 10,
@@ -140,13 +147,6 @@
       "label": "Soft Clustering",
       "count": 8,
       "family": "modelling",
-      "related": []
-    },
-    {
-      "id": "brain-resilience",
-      "label": "Brain Resilience",
-      "count": 7,
-      "family": "pathology",
       "related": []
     },
     {
@@ -234,10 +234,24 @@
       "related": []
     },
     {
+      "id": "visual-cortex",
+      "label": "Visual Cortex",
+      "count": 2,
+      "family": "concepts",
+      "related": []
+    },
+    {
       "id": "autism",
       "label": "Autism",
       "count": 1,
       "family": "pathology",
+      "related": []
+    },
+    {
+      "id": "basal-ganglia",
+      "label": "Basal Ganglia",
+      "count": 1,
+      "family": "concepts",
       "related": []
     },
     {
